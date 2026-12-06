@@ -1,0 +1,5022 @@
+{
+  "surveyedAt": "2026-12-06T10:00:49.177Z",
+  "modes": [
+    {
+      "name": "Swiss system",
+      "steps": [
+        {
+          "step": "Tournament Settings",
+          "sections": [
+            {
+              "title": "Swiss System",
+              "help": "In the Swiss system, after Round 1, with the switch OFF, Teams are randomly paired within a group with the same number of wins. With the switch ON the algorithm attempts to pair adjacently ranked Teams, as 1 vs 2, 3 vs 4, etc. For Round 1 in both schemes, the top half of the Teams are paired with the lower half. No pairings are repeated.",
+              "rows": [
+                {
+                  "label": "Use table position in Swiss system calculation",
+                  "sub": "Switch: OFF = Dutch version, ON = Monrad version",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tables",
+              "help": "Tables can be added or deactivated during the tournament.",
+              "rows": [
+                {
+                  "label": "Number of Tables",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Table",
+                      "id": "mat-select-0",
+                      "options": [
+                        "1 Table",
+                        "2 Tables",
+                        "3 Tables",
+                        "4 Tables",
+                        "5 Tables",
+                        "6 Tables",
+                        "7 Tables",
+                        "8 Tables",
+                        "9 Tables",
+                        "10 Tables",
+                        "11 Tables",
+                        "12 Tables",
+                        "13 Tables",
+                        "14 Tables",
+                        "15 Tables",
+                        "16 Tables",
+                        "17 Tables",
+                        "18 Tables",
+                        "19 Tables",
+                        "20 Tables",
+                        "21 Tables",
+                        "22 Tables",
+                        "23 Tables",
+                        "24 Tables",
+                        "25 Tables",
+                        "26 Tables",
+                        "27 Tables",
+                        "28 Tables",
+                        "29 Tables",
+                        "30 Tables",
+                        "31 Tables",
+                        "32 Tables",
+                        "33 Tables",
+                        "34 Tables",
+                        "35 Tables",
+                        "36 Tables",
+                        "37 Tables",
+                        "38 Tables",
+                        "39 Tables",
+                        "40 Tables",
+                        "41 Tables",
+                        "42 Tables",
+                        "43 Tables",
+                        "44 Tables",
+                        "45 Tables",
+                        "46 Tables",
+                        "47 Tables",
+                        "48 Tables",
+                        "49 Tables",
+                        "50 Tables",
+                        "51 Tables",
+                        "52 Tables",
+                        "53 Tables",
+                        "54 Tables",
+                        "55 Tables",
+                        "56 Tables",
+                        "57 Tables",
+                        "58 Tables",
+                        "59 Tables",
+                        "60 Tables",
+                        "61 Tables",
+                        "62 Tables",
+                        "63 Tables",
+                        "64 Tables",
+                        "65 Tables",
+                        "66 Tables",
+                        "67 Tables",
+                        "68 Tables",
+                        "69 Tables",
+                        "70 Tables",
+                        "71 Tables",
+                        "72 Tables",
+                        "73 Tables",
+                        "74 Tables",
+                        "75 Tables",
+                        "76 Tables",
+                        "77 Tables",
+                        "78 Tables",
+                        "79 Tables",
+                        "80 Tables",
+                        "81 Tables",
+                        "82 Tables",
+                        "83 Tables",
+                        "84 Tables",
+                        "85 Tables",
+                        "86 Tables",
+                        "87 Tables",
+                        "88 Tables",
+                        "89 Tables",
+                        "90 Tables",
+                        "91 Tables",
+                        "92 Tables",
+                        "93 Tables",
+                        "94 Tables",
+                        "95 Tables",
+                        "96 Tables",
+                        "97 Tables",
+                        "98 Tables",
+                        "99 Tables",
+                        "100 Tables",
+                        "101 Tables",
+                        "102 Tables",
+                        "103 Tables",
+                        "104 Tables",
+                        "105 Tables",
+                        "106 Tables",
+                        "107 Tables",
+                        "108 Tables",
+                        "109 Tables",
+                        "110 Tables",
+                        "111 Tables",
+                        "112 Tables",
+                        "113 Tables",
+                        "114 Tables",
+                        "115 Tables",
+                        "116 Tables",
+                        "117 Tables",
+                        "118 Tables",
+                        "119 Tables",
+                        "120 Tables",
+                        "121 Tables",
+                        "122 Tables",
+                        "123 Tables",
+                        "124 Tables",
+                        "125 Tables",
+                        "126 Tables",
+                        "127 Tables",
+                        "128 Tables",
+                        "129 Tables",
+                        "130 Tables",
+                        "131 Tables",
+                        "132 Tables",
+                        "133 Tables",
+                        "134 Tables",
+                        "135 Tables",
+                        "136 Tables",
+                        "137 Tables",
+                        "138 Tables",
+                        "139 Tables",
+                        "140 Tables",
+                        "141 Tables",
+                        "142 Tables",
+                        "143 Tables",
+                        "144 Tables",
+                        "145 Tables",
+                        "146 Tables",
+                        "147 Tables",
+                        "148 Tables",
+                        "149 Tables",
+                        "150 Tables",
+                        "151 Tables",
+                        "152 Tables",
+                        "153 Tables",
+                        "154 Tables",
+                        "155 Tables",
+                        "156 Tables",
+                        "157 Tables",
+                        "158 Tables",
+                        "159 Tables",
+                        "160 Tables",
+                        "161 Tables",
+                        "162 Tables",
+                        "163 Tables",
+                        "164 Tables",
+                        "165 Tables",
+                        "166 Tables",
+                        "167 Tables",
+                        "168 Tables",
+                        "169 Tables",
+                        "170 Tables",
+                        "171 Tables",
+                        "172 Tables",
+                        "173 Tables",
+                        "174 Tables",
+                        "175 Tables",
+                        "176 Tables",
+                        "177 Tables",
+                        "178 Tables",
+                        "179 Tables",
+                        "180 Tables",
+                        "181 Tables",
+                        "182 Tables",
+                        "183 Tables",
+                        "184 Tables",
+                        "185 Tables",
+                        "186 Tables",
+                        "187 Tables",
+                        "188 Tables",
+                        "189 Tables",
+                        "190 Tables",
+                        "191 Tables",
+                        "192 Tables",
+                        "193 Tables",
+                        "194 Tables",
+                        "195 Tables",
+                        "196 Tables",
+                        "197 Tables",
+                        "198 Tables",
+                        "199 Tables",
+                        "200 Tables"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Goals",
+              "help": "If 'Quick Entry' is selected, you can only choose the winning team or draw. This option can be changed before starting the elimination system. 'Goals for Win' can be changed during the tournament.",
+              "rows": [
+                {
+                  "label": "Quick Entry",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Quick Entry",
+                      "on": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Goals to Win7 Goals",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Goals to Win",
+                      "on": true
+                    },
+                    {
+                      "type": "select",
+                      "value": "7 Goals",
+                      "id": "mat-select-6",
+                      "options": [
+                        "1 Goal",
+                        "2 Goals",
+                        "3 Goals",
+                        "4 Goals",
+                        "5 Goals",
+                        "6 Goals",
+                        "7 Goals",
+                        "8 Goals",
+                        "9 Goals",
+                        "10 Goals",
+                        "11 Goals",
+                        "12 Goals",
+                        "13 Goals",
+                        "14 Goals",
+                        "15 Goals",
+                        "16 Goals",
+                        "17 Goals",
+                        "18 Goals",
+                        "19 Goals",
+                        "20 Goals",
+                        "21 Goals",
+                        "22 Goals",
+                        "23 Goals",
+                        "24 Goals",
+                        "25 Goals",
+                        "26 Goals",
+                        "27 Goals",
+                        "28 Goals",
+                        "29 Goals",
+                        "30 Goals",
+                        "31 Goals",
+                        "32 Goals",
+                        "33 Goals",
+                        "34 Goals",
+                        "35 Goals",
+                        "36 Goals",
+                        "37 Goals",
+                        "38 Goals",
+                        "39 Goals",
+                        "40 Goals",
+                        "41 Goals",
+                        "42 Goals",
+                        "43 Goals",
+                        "44 Goals",
+                        "45 Goals",
+                        "46 Goals",
+                        "47 Goals",
+                        "48 Goals",
+                        "49 Goals",
+                        "50 Goals",
+                        "51 Goals",
+                        "52 Goals",
+                        "53 Goals",
+                        "54 Goals",
+                        "55 Goals",
+                        "56 Goals",
+                        "57 Goals",
+                        "58 Goals",
+                        "59 Goals",
+                        "60 Goals",
+                        "61 Goals",
+                        "62 Goals",
+                        "63 Goals",
+                        "64 Goals",
+                        "65 Goals",
+                        "66 Goals",
+                        "67 Goals",
+                        "68 Goals",
+                        "69 Goals",
+                        "70 Goals",
+                        "71 Goals",
+                        "72 Goals",
+                        "73 Goals",
+                        "74 Goals",
+                        "75 Goals",
+                        "76 Goals",
+                        "77 Goals",
+                        "78 Goals",
+                        "79 Goals",
+                        "80 Goals",
+                        "81 Goals",
+                        "82 Goals",
+                        "83 Goals",
+                        "84 Goals",
+                        "85 Goals",
+                        "86 Goals",
+                        "87 Goals",
+                        "88 Goals",
+                        "89 Goals",
+                        "90 Goals",
+                        "91 Goals",
+                        "92 Goals",
+                        "93 Goals",
+                        "94 Goals",
+                        "95 Goals",
+                        "96 Goals",
+                        "97 Goals",
+                        "98 Goals",
+                        "99 Goals",
+                        "100 Goals"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "checkbox",
+                      "label": "Draw",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Winning Sets",
+              "help": "",
+              "rows": [
+                {
+                  "label": "Winning Sets",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Set",
+                      "id": "mat-select-2",
+                      "options": [
+                        "1 Set",
+                        "2 Sets",
+                        "3 Sets",
+                        "4 Sets",
+                        "5 Sets",
+                        "6 Sets",
+                        "7 Sets",
+                        "8 Sets",
+                        "9 Sets",
+                        "10 Sets"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Standings Points",
+              "help": "The 'points for scarce matches' setting allows points to be awarded, to the loser of a game, that has a scarce goal difference. For multiple sets or disciplines, all goals of that matches are added.",
+              "rows": [
+                {
+                  "label": "Points for Win",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "2 Points",
+                      "id": "mat-select-4",
+                      "options": [
+                        "1 Point",
+                        "2 Points",
+                        "3 Points",
+                        "4 Points",
+                        "5 Points",
+                        "6 Points",
+                        "7 Points",
+                        "8 Points",
+                        "9 Points",
+                        "10 Points",
+                        "11 Points",
+                        "12 Points",
+                        "13 Points",
+                        "14 Points",
+                        "15 Points",
+                        "16 Points",
+                        "17 Points",
+                        "18 Points",
+                        "19 Points",
+                        "20 Points",
+                        "21 Points",
+                        "22 Points",
+                        "23 Points",
+                        "24 Points",
+                        "25 Points",
+                        "26 Points",
+                        "27 Points",
+                        "28 Points",
+                        "29 Points",
+                        "30 Points",
+                        "31 Points",
+                        "32 Points",
+                        "33 Points",
+                        "34 Points",
+                        "35 Points",
+                        "36 Points",
+                        "37 Points",
+                        "38 Points",
+                        "39 Points",
+                        "40 Points",
+                        "41 Points",
+                        "42 Points",
+                        "43 Points",
+                        "44 Points",
+                        "45 Points",
+                        "46 Points",
+                        "47 Points",
+                        "48 Points",
+                        "49 Points",
+                        "50 Points",
+                        "51 Points",
+                        "52 Points",
+                        "53 Points",
+                        "54 Points",
+                        "55 Points",
+                        "56 Points",
+                        "57 Points",
+                        "58 Points",
+                        "59 Points",
+                        "60 Points",
+                        "61 Points",
+                        "62 Points",
+                        "63 Points",
+                        "64 Points",
+                        "65 Points",
+                        "66 Points",
+                        "67 Points",
+                        "68 Points",
+                        "69 Points",
+                        "70 Points",
+                        "71 Points",
+                        "72 Points",
+                        "73 Points",
+                        "74 Points",
+                        "75 Points",
+                        "76 Points",
+                        "77 Points",
+                        "78 Points",
+                        "79 Points",
+                        "80 Points",
+                        "81 Points",
+                        "82 Points",
+                        "83 Points",
+                        "84 Points",
+                        "85 Points",
+                        "86 Points",
+                        "87 Points",
+                        "88 Points",
+                        "89 Points",
+                        "90 Points",
+                        "91 Points",
+                        "92 Points",
+                        "93 Points",
+                        "94 Points",
+                        "95 Points",
+                        "96 Points",
+                        "97 Points",
+                        "98 Points",
+                        "99 Points",
+                        "100 Points"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Point",
+                      "id": "mat-select-8",
+                      "options": "ERR locator.click: Timeout 3000ms exceeded."
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for scarce matches",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bye",
+              "help": "If a player/team is not playing in a round due to an uneven number of participants, a bye will be assigned. A bye will be rated as a won game, were the notional opponent scores half of the points.",
+              "rows": [
+                {
+                  "label": "Rate Byes",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Disciplines",
+              "help": "Disciplines are several games in one match. If teams should play a double and single match or Foosball and Ping Pong (etc.) in one match, a discipline can be created for each of them.",
+              "rows": [
+                {
+                  "label": "Disciplines",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Add Participants",
+          "participantTypes": [
+            {
+              "cls": "name-mode z-depth-1 hoverable teams image-teams-after ng-star-inserted",
+              "name": "Team Names",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Team Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Team Names\nclose\nTeam Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable single image-players-after ng-star-inserted",
+              "name": "Single Players",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Single Players\nclose\nPlayer Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable byp image-dyp-after ng-star-inserted",
+              "name": "Doubles",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Teams",
+                    "help": ""
+                  }
+                ],
+                "inputs": [
+                  "text",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Doubles\nclose\nTeams\n1\nadd"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable dyp image-dyp-after ng-star-inserted",
+              "name": "Draw Your Partner",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "A and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step."
+                  }
+                ],
+                "inputs": [
+                  "checkbox",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Draw Your Partner\nclose\nPlayer Names\nexpand_more\n\nA and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step.\n\nSet Players\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            }
+          ]
+        },
+        {
+          "step": "after participants (first type, 8 entries)",
+          "url": "/new",
+          "h1": "Add Participants",
+          "modal": "That is one good-looking tournament!\n\nDo you want to give it a name? \nTournament Name\n\nCANCEL\nSELECT THIS MODE"
+        }
+      ],
+      "explanation": "Swiss system\nclose\nIn a Swiss System tournament the calculation of rounds will be based on the strengths of the participants. In principle, every team is up against every other team, but the opponents are drawn in a way, that the teams preferably play against teams next to them in the table. This leads to an meaningful table after a few rounds.\n\nPerfect for big tournaments where without enough time for a Round Robin.\nParticipants\n\nSingle, Teams, DYP (Draw your Partner)\n\nVery good for....\ntournaments without enough time for a complete Round Robin.\nlarge and small tournaments.\na fast way to find the best participant without an elimination round.\nAlso known as:\n\n-\n\nSELECT THIS MODE"
+    },
+    {
+      "name": "Rounds",
+      "steps": [
+        {
+          "step": "Tournament Settings",
+          "sections": [
+            {
+              "title": "Tables",
+              "help": "Tables can be added or deactivated during the tournament.",
+              "rows": [
+                {
+                  "label": "Number of Tables",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Table",
+                      "id": "mat-select-0",
+                      "options": [
+                        "1 Table",
+                        "2 Tables",
+                        "3 Tables",
+                        "4 Tables",
+                        "5 Tables",
+                        "6 Tables",
+                        "7 Tables",
+                        "8 Tables",
+                        "9 Tables",
+                        "10 Tables",
+                        "11 Tables",
+                        "12 Tables",
+                        "13 Tables",
+                        "14 Tables",
+                        "15 Tables",
+                        "16 Tables",
+                        "17 Tables",
+                        "18 Tables",
+                        "19 Tables",
+                        "20 Tables",
+                        "21 Tables",
+                        "22 Tables",
+                        "23 Tables",
+                        "24 Tables",
+                        "25 Tables",
+                        "26 Tables",
+                        "27 Tables",
+                        "28 Tables",
+                        "29 Tables",
+                        "30 Tables",
+                        "31 Tables",
+                        "32 Tables",
+                        "33 Tables",
+                        "34 Tables",
+                        "35 Tables",
+                        "36 Tables",
+                        "37 Tables",
+                        "38 Tables",
+                        "39 Tables",
+                        "40 Tables",
+                        "41 Tables",
+                        "42 Tables",
+                        "43 Tables",
+                        "44 Tables",
+                        "45 Tables",
+                        "46 Tables",
+                        "47 Tables",
+                        "48 Tables",
+                        "49 Tables",
+                        "50 Tables",
+                        "51 Tables",
+                        "52 Tables",
+                        "53 Tables",
+                        "54 Tables",
+                        "55 Tables",
+                        "56 Tables",
+                        "57 Tables",
+                        "58 Tables",
+                        "59 Tables",
+                        "60 Tables",
+                        "61 Tables",
+                        "62 Tables",
+                        "63 Tables",
+                        "64 Tables",
+                        "65 Tables",
+                        "66 Tables",
+                        "67 Tables",
+                        "68 Tables",
+                        "69 Tables",
+                        "70 Tables",
+                        "71 Tables",
+                        "72 Tables",
+                        "73 Tables",
+                        "74 Tables",
+                        "75 Tables",
+                        "76 Tables",
+                        "77 Tables",
+                        "78 Tables",
+                        "79 Tables",
+                        "80 Tables",
+                        "81 Tables",
+                        "82 Tables",
+                        "83 Tables",
+                        "84 Tables",
+                        "85 Tables",
+                        "86 Tables",
+                        "87 Tables",
+                        "88 Tables",
+                        "89 Tables",
+                        "90 Tables",
+                        "91 Tables",
+                        "92 Tables",
+                        "93 Tables",
+                        "94 Tables",
+                        "95 Tables",
+                        "96 Tables",
+                        "97 Tables",
+                        "98 Tables",
+                        "99 Tables",
+                        "100 Tables",
+                        "101 Tables",
+                        "102 Tables",
+                        "103 Tables",
+                        "104 Tables",
+                        "105 Tables",
+                        "106 Tables",
+                        "107 Tables",
+                        "108 Tables",
+                        "109 Tables",
+                        "110 Tables",
+                        "111 Tables",
+                        "112 Tables",
+                        "113 Tables",
+                        "114 Tables",
+                        "115 Tables",
+                        "116 Tables",
+                        "117 Tables",
+                        "118 Tables",
+                        "119 Tables",
+                        "120 Tables",
+                        "121 Tables",
+                        "122 Tables",
+                        "123 Tables",
+                        "124 Tables",
+                        "125 Tables",
+                        "126 Tables",
+                        "127 Tables",
+                        "128 Tables",
+                        "129 Tables",
+                        "130 Tables",
+                        "131 Tables",
+                        "132 Tables",
+                        "133 Tables",
+                        "134 Tables",
+                        "135 Tables",
+                        "136 Tables",
+                        "137 Tables",
+                        "138 Tables",
+                        "139 Tables",
+                        "140 Tables",
+                        "141 Tables",
+                        "142 Tables",
+                        "143 Tables",
+                        "144 Tables",
+                        "145 Tables",
+                        "146 Tables",
+                        "147 Tables",
+                        "148 Tables",
+                        "149 Tables",
+                        "150 Tables",
+                        "151 Tables",
+                        "152 Tables",
+                        "153 Tables",
+                        "154 Tables",
+                        "155 Tables",
+                        "156 Tables",
+                        "157 Tables",
+                        "158 Tables",
+                        "159 Tables",
+                        "160 Tables",
+                        "161 Tables",
+                        "162 Tables",
+                        "163 Tables",
+                        "164 Tables",
+                        "165 Tables",
+                        "166 Tables",
+                        "167 Tables",
+                        "168 Tables",
+                        "169 Tables",
+                        "170 Tables",
+                        "171 Tables",
+                        "172 Tables",
+                        "173 Tables",
+                        "174 Tables",
+                        "175 Tables",
+                        "176 Tables",
+                        "177 Tables",
+                        "178 Tables",
+                        "179 Tables",
+                        "180 Tables",
+                        "181 Tables",
+                        "182 Tables",
+                        "183 Tables",
+                        "184 Tables",
+                        "185 Tables",
+                        "186 Tables",
+                        "187 Tables",
+                        "188 Tables",
+                        "189 Tables",
+                        "190 Tables",
+                        "191 Tables",
+                        "192 Tables",
+                        "193 Tables",
+                        "194 Tables",
+                        "195 Tables",
+                        "196 Tables",
+                        "197 Tables",
+                        "198 Tables",
+                        "199 Tables",
+                        "200 Tables"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Goals",
+              "help": "If 'Quick Entry' is selected, you can only choose the winning team or draw. This option can be changed before starting the elimination system. 'Goals for Win' can be changed during the tournament.",
+              "rows": [
+                {
+                  "label": "Quick Entry",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Quick Entry",
+                      "on": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Goals to Win7 Goals",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Goals to Win",
+                      "on": true
+                    },
+                    {
+                      "type": "select",
+                      "value": "7 Goals",
+                      "id": "mat-select-6",
+                      "options": [
+                        "1 Goal",
+                        "2 Goals",
+                        "3 Goals",
+                        "4 Goals",
+                        "5 Goals",
+                        "6 Goals",
+                        "7 Goals",
+                        "8 Goals",
+                        "9 Goals",
+                        "10 Goals",
+                        "11 Goals",
+                        "12 Goals",
+                        "13 Goals",
+                        "14 Goals",
+                        "15 Goals",
+                        "16 Goals",
+                        "17 Goals",
+                        "18 Goals",
+                        "19 Goals",
+                        "20 Goals",
+                        "21 Goals",
+                        "22 Goals",
+                        "23 Goals",
+                        "24 Goals",
+                        "25 Goals",
+                        "26 Goals",
+                        "27 Goals",
+                        "28 Goals",
+                        "29 Goals",
+                        "30 Goals",
+                        "31 Goals",
+                        "32 Goals",
+                        "33 Goals",
+                        "34 Goals",
+                        "35 Goals",
+                        "36 Goals",
+                        "37 Goals",
+                        "38 Goals",
+                        "39 Goals",
+                        "40 Goals",
+                        "41 Goals",
+                        "42 Goals",
+                        "43 Goals",
+                        "44 Goals",
+                        "45 Goals",
+                        "46 Goals",
+                        "47 Goals",
+                        "48 Goals",
+                        "49 Goals",
+                        "50 Goals",
+                        "51 Goals",
+                        "52 Goals",
+                        "53 Goals",
+                        "54 Goals",
+                        "55 Goals",
+                        "56 Goals",
+                        "57 Goals",
+                        "58 Goals",
+                        "59 Goals",
+                        "60 Goals",
+                        "61 Goals",
+                        "62 Goals",
+                        "63 Goals",
+                        "64 Goals",
+                        "65 Goals",
+                        "66 Goals",
+                        "67 Goals",
+                        "68 Goals",
+                        "69 Goals",
+                        "70 Goals",
+                        "71 Goals",
+                        "72 Goals",
+                        "73 Goals",
+                        "74 Goals",
+                        "75 Goals",
+                        "76 Goals",
+                        "77 Goals",
+                        "78 Goals",
+                        "79 Goals",
+                        "80 Goals",
+                        "81 Goals",
+                        "82 Goals",
+                        "83 Goals",
+                        "84 Goals",
+                        "85 Goals",
+                        "86 Goals",
+                        "87 Goals",
+                        "88 Goals",
+                        "89 Goals",
+                        "90 Goals",
+                        "91 Goals",
+                        "92 Goals",
+                        "93 Goals",
+                        "94 Goals",
+                        "95 Goals",
+                        "96 Goals",
+                        "97 Goals",
+                        "98 Goals",
+                        "99 Goals",
+                        "100 Goals"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "checkbox",
+                      "label": "Draw",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Winning Sets",
+              "help": "",
+              "rows": [
+                {
+                  "label": "Winning Sets",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Set",
+                      "id": "mat-select-2",
+                      "options": [
+                        "1 Set",
+                        "2 Sets",
+                        "3 Sets",
+                        "4 Sets",
+                        "5 Sets",
+                        "6 Sets",
+                        "7 Sets",
+                        "8 Sets",
+                        "9 Sets",
+                        "10 Sets"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Standings Points",
+              "help": "The 'points for scarce matches' setting allows points to be awarded, to the loser of a game, that has a scarce goal difference. For multiple sets or disciplines, all goals of that matches are added.",
+              "rows": [
+                {
+                  "label": "Points for Win",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "2 Points",
+                      "id": "mat-select-4",
+                      "options": [
+                        "1 Point",
+                        "2 Points",
+                        "3 Points",
+                        "4 Points",
+                        "5 Points",
+                        "6 Points",
+                        "7 Points",
+                        "8 Points",
+                        "9 Points",
+                        "10 Points",
+                        "11 Points",
+                        "12 Points",
+                        "13 Points",
+                        "14 Points",
+                        "15 Points",
+                        "16 Points",
+                        "17 Points",
+                        "18 Points",
+                        "19 Points",
+                        "20 Points",
+                        "21 Points",
+                        "22 Points",
+                        "23 Points",
+                        "24 Points",
+                        "25 Points",
+                        "26 Points",
+                        "27 Points",
+                        "28 Points",
+                        "29 Points",
+                        "30 Points",
+                        "31 Points",
+                        "32 Points",
+                        "33 Points",
+                        "34 Points",
+                        "35 Points",
+                        "36 Points",
+                        "37 Points",
+                        "38 Points",
+                        "39 Points",
+                        "40 Points",
+                        "41 Points",
+                        "42 Points",
+                        "43 Points",
+                        "44 Points",
+                        "45 Points",
+                        "46 Points",
+                        "47 Points",
+                        "48 Points",
+                        "49 Points",
+                        "50 Points",
+                        "51 Points",
+                        "52 Points",
+                        "53 Points",
+                        "54 Points",
+                        "55 Points",
+                        "56 Points",
+                        "57 Points",
+                        "58 Points",
+                        "59 Points",
+                        "60 Points",
+                        "61 Points",
+                        "62 Points",
+                        "63 Points",
+                        "64 Points",
+                        "65 Points",
+                        "66 Points",
+                        "67 Points",
+                        "68 Points",
+                        "69 Points",
+                        "70 Points",
+                        "71 Points",
+                        "72 Points",
+                        "73 Points",
+                        "74 Points",
+                        "75 Points",
+                        "76 Points",
+                        "77 Points",
+                        "78 Points",
+                        "79 Points",
+                        "80 Points",
+                        "81 Points",
+                        "82 Points",
+                        "83 Points",
+                        "84 Points",
+                        "85 Points",
+                        "86 Points",
+                        "87 Points",
+                        "88 Points",
+                        "89 Points",
+                        "90 Points",
+                        "91 Points",
+                        "92 Points",
+                        "93 Points",
+                        "94 Points",
+                        "95 Points",
+                        "96 Points",
+                        "97 Points",
+                        "98 Points",
+                        "99 Points",
+                        "100 Points"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Point",
+                      "id": "mat-select-8",
+                      "options": "ERR locator.click: Timeout 3000ms exceeded."
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for scarce matches",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bye",
+              "help": "If a player/team is not playing in a round due to an uneven number of participants, a bye will be assigned. A bye will be rated as a won game, were the notional opponent scores half of the points.",
+              "rows": [
+                {
+                  "label": "Rate Byes",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Disciplines",
+              "help": "Disciplines are several games in one match. If teams should play a double and single match or Foosball and Ping Pong (etc.) in one match, a discipline can be created for each of them.",
+              "rows": [
+                {
+                  "label": "Disciplines",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Add Participants",
+          "participantTypes": [
+            {
+              "cls": "name-mode z-depth-1 hoverable teams image-teams-after ng-star-inserted",
+              "name": "Team Names",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Team Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Team Names\nclose\nTeam Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable single image-players-after ng-star-inserted",
+              "name": "Single Players",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Single Players\nclose\nPlayer Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable byp image-dyp-after ng-star-inserted",
+              "name": "Doubles",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Teams",
+                    "help": ""
+                  }
+                ],
+                "inputs": [
+                  "text",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Doubles\nclose\nTeams\n1\nadd"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable dyp image-dyp-after ng-star-inserted",
+              "name": "Draw Your Partner",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "A and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step."
+                  }
+                ],
+                "inputs": [
+                  "checkbox",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Draw Your Partner\nclose\nPlayer Names\nexpand_more\n\nA and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step.\n\nSet Players\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            }
+          ]
+        },
+        {
+          "step": "after participants (first type, 8 entries)",
+          "url": "/new",
+          "h1": "Create Groups",
+          "modal": null
+        }
+      ],
+      "explanation": "Rounds\nclose\nThe round system is a shorter version of round robin. Each team is playing every round against another team from the same group. Unlike „Round Robin“, you can play as many rounds as you like. When all players have played against everyone from the same group, it starts over.\nParticipants\n\nSingle, Teams, DYP (Draw your Partner)\n\nVery good for....\nlarge tournaments\ntournaments with a fixed timeframe and not enough time for a full „Round Robin“.\na qualifying before an elimination round.\nseparating good player in to different groups.\nAlso known as:\n\nSingle Rounds, League-System\n\nSELECT THIS MODE"
+    },
+    {
+      "name": "Round Robin",
+      "steps": [
+        {
+          "step": "Tournament Settings",
+          "sections": [
+            {
+              "title": "Tables",
+              "help": "Tables can be added or deactivated during the tournament.",
+              "rows": [
+                {
+                  "label": "Number of Tables",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Table",
+                      "id": "mat-select-0",
+                      "options": [
+                        "1 Table",
+                        "2 Tables",
+                        "3 Tables",
+                        "4 Tables",
+                        "5 Tables",
+                        "6 Tables",
+                        "7 Tables",
+                        "8 Tables",
+                        "9 Tables",
+                        "10 Tables",
+                        "11 Tables",
+                        "12 Tables",
+                        "13 Tables",
+                        "14 Tables",
+                        "15 Tables",
+                        "16 Tables",
+                        "17 Tables",
+                        "18 Tables",
+                        "19 Tables",
+                        "20 Tables",
+                        "21 Tables",
+                        "22 Tables",
+                        "23 Tables",
+                        "24 Tables",
+                        "25 Tables",
+                        "26 Tables",
+                        "27 Tables",
+                        "28 Tables",
+                        "29 Tables",
+                        "30 Tables",
+                        "31 Tables",
+                        "32 Tables",
+                        "33 Tables",
+                        "34 Tables",
+                        "35 Tables",
+                        "36 Tables",
+                        "37 Tables",
+                        "38 Tables",
+                        "39 Tables",
+                        "40 Tables",
+                        "41 Tables",
+                        "42 Tables",
+                        "43 Tables",
+                        "44 Tables",
+                        "45 Tables",
+                        "46 Tables",
+                        "47 Tables",
+                        "48 Tables",
+                        "49 Tables",
+                        "50 Tables",
+                        "51 Tables",
+                        "52 Tables",
+                        "53 Tables",
+                        "54 Tables",
+                        "55 Tables",
+                        "56 Tables",
+                        "57 Tables",
+                        "58 Tables",
+                        "59 Tables",
+                        "60 Tables",
+                        "61 Tables",
+                        "62 Tables",
+                        "63 Tables",
+                        "64 Tables",
+                        "65 Tables",
+                        "66 Tables",
+                        "67 Tables",
+                        "68 Tables",
+                        "69 Tables",
+                        "70 Tables",
+                        "71 Tables",
+                        "72 Tables",
+                        "73 Tables",
+                        "74 Tables",
+                        "75 Tables",
+                        "76 Tables",
+                        "77 Tables",
+                        "78 Tables",
+                        "79 Tables",
+                        "80 Tables",
+                        "81 Tables",
+                        "82 Tables",
+                        "83 Tables",
+                        "84 Tables",
+                        "85 Tables",
+                        "86 Tables",
+                        "87 Tables",
+                        "88 Tables",
+                        "89 Tables",
+                        "90 Tables",
+                        "91 Tables",
+                        "92 Tables",
+                        "93 Tables",
+                        "94 Tables",
+                        "95 Tables",
+                        "96 Tables",
+                        "97 Tables",
+                        "98 Tables",
+                        "99 Tables",
+                        "100 Tables",
+                        "101 Tables",
+                        "102 Tables",
+                        "103 Tables",
+                        "104 Tables",
+                        "105 Tables",
+                        "106 Tables",
+                        "107 Tables",
+                        "108 Tables",
+                        "109 Tables",
+                        "110 Tables",
+                        "111 Tables",
+                        "112 Tables",
+                        "113 Tables",
+                        "114 Tables",
+                        "115 Tables",
+                        "116 Tables",
+                        "117 Tables",
+                        "118 Tables",
+                        "119 Tables",
+                        "120 Tables",
+                        "121 Tables",
+                        "122 Tables",
+                        "123 Tables",
+                        "124 Tables",
+                        "125 Tables",
+                        "126 Tables",
+                        "127 Tables",
+                        "128 Tables",
+                        "129 Tables",
+                        "130 Tables",
+                        "131 Tables",
+                        "132 Tables",
+                        "133 Tables",
+                        "134 Tables",
+                        "135 Tables",
+                        "136 Tables",
+                        "137 Tables",
+                        "138 Tables",
+                        "139 Tables",
+                        "140 Tables",
+                        "141 Tables",
+                        "142 Tables",
+                        "143 Tables",
+                        "144 Tables",
+                        "145 Tables",
+                        "146 Tables",
+                        "147 Tables",
+                        "148 Tables",
+                        "149 Tables",
+                        "150 Tables",
+                        "151 Tables",
+                        "152 Tables",
+                        "153 Tables",
+                        "154 Tables",
+                        "155 Tables",
+                        "156 Tables",
+                        "157 Tables",
+                        "158 Tables",
+                        "159 Tables",
+                        "160 Tables",
+                        "161 Tables",
+                        "162 Tables",
+                        "163 Tables",
+                        "164 Tables",
+                        "165 Tables",
+                        "166 Tables",
+                        "167 Tables",
+                        "168 Tables",
+                        "169 Tables",
+                        "170 Tables",
+                        "171 Tables",
+                        "172 Tables",
+                        "173 Tables",
+                        "174 Tables",
+                        "175 Tables",
+                        "176 Tables",
+                        "177 Tables",
+                        "178 Tables",
+                        "179 Tables",
+                        "180 Tables",
+                        "181 Tables",
+                        "182 Tables",
+                        "183 Tables",
+                        "184 Tables",
+                        "185 Tables",
+                        "186 Tables",
+                        "187 Tables",
+                        "188 Tables",
+                        "189 Tables",
+                        "190 Tables",
+                        "191 Tables",
+                        "192 Tables",
+                        "193 Tables",
+                        "194 Tables",
+                        "195 Tables",
+                        "196 Tables",
+                        "197 Tables",
+                        "198 Tables",
+                        "199 Tables",
+                        "200 Tables"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Goals",
+              "help": "If 'Quick Entry' is selected, you can only choose the winning team or draw. This option can be changed before starting the elimination system. 'Goals for Win' can be changed during the tournament.",
+              "rows": [
+                {
+                  "label": "Quick Entry",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Quick Entry",
+                      "on": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Goals to Win7 Goals",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Goals to Win",
+                      "on": true
+                    },
+                    {
+                      "type": "select",
+                      "value": "7 Goals",
+                      "id": "mat-select-6",
+                      "options": [
+                        "1 Goal",
+                        "2 Goals",
+                        "3 Goals",
+                        "4 Goals",
+                        "5 Goals",
+                        "6 Goals",
+                        "7 Goals",
+                        "8 Goals",
+                        "9 Goals",
+                        "10 Goals",
+                        "11 Goals",
+                        "12 Goals",
+                        "13 Goals",
+                        "14 Goals",
+                        "15 Goals",
+                        "16 Goals",
+                        "17 Goals",
+                        "18 Goals",
+                        "19 Goals",
+                        "20 Goals",
+                        "21 Goals",
+                        "22 Goals",
+                        "23 Goals",
+                        "24 Goals",
+                        "25 Goals",
+                        "26 Goals",
+                        "27 Goals",
+                        "28 Goals",
+                        "29 Goals",
+                        "30 Goals",
+                        "31 Goals",
+                        "32 Goals",
+                        "33 Goals",
+                        "34 Goals",
+                        "35 Goals",
+                        "36 Goals",
+                        "37 Goals",
+                        "38 Goals",
+                        "39 Goals",
+                        "40 Goals",
+                        "41 Goals",
+                        "42 Goals",
+                        "43 Goals",
+                        "44 Goals",
+                        "45 Goals",
+                        "46 Goals",
+                        "47 Goals",
+                        "48 Goals",
+                        "49 Goals",
+                        "50 Goals",
+                        "51 Goals",
+                        "52 Goals",
+                        "53 Goals",
+                        "54 Goals",
+                        "55 Goals",
+                        "56 Goals",
+                        "57 Goals",
+                        "58 Goals",
+                        "59 Goals",
+                        "60 Goals",
+                        "61 Goals",
+                        "62 Goals",
+                        "63 Goals",
+                        "64 Goals",
+                        "65 Goals",
+                        "66 Goals",
+                        "67 Goals",
+                        "68 Goals",
+                        "69 Goals",
+                        "70 Goals",
+                        "71 Goals",
+                        "72 Goals",
+                        "73 Goals",
+                        "74 Goals",
+                        "75 Goals",
+                        "76 Goals",
+                        "77 Goals",
+                        "78 Goals",
+                        "79 Goals",
+                        "80 Goals",
+                        "81 Goals",
+                        "82 Goals",
+                        "83 Goals",
+                        "84 Goals",
+                        "85 Goals",
+                        "86 Goals",
+                        "87 Goals",
+                        "88 Goals",
+                        "89 Goals",
+                        "90 Goals",
+                        "91 Goals",
+                        "92 Goals",
+                        "93 Goals",
+                        "94 Goals",
+                        "95 Goals",
+                        "96 Goals",
+                        "97 Goals",
+                        "98 Goals",
+                        "99 Goals",
+                        "100 Goals"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "checkbox",
+                      "label": "Draw",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Winning Sets",
+              "help": "",
+              "rows": [
+                {
+                  "label": "Winning Sets",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Set",
+                      "id": "mat-select-2",
+                      "options": [
+                        "1 Set",
+                        "2 Sets",
+                        "3 Sets",
+                        "4 Sets",
+                        "5 Sets",
+                        "6 Sets",
+                        "7 Sets",
+                        "8 Sets",
+                        "9 Sets",
+                        "10 Sets"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Standings Points",
+              "help": "The 'points for scarce matches' setting allows points to be awarded, to the loser of a game, that has a scarce goal difference. For multiple sets or disciplines, all goals of that matches are added.",
+              "rows": [
+                {
+                  "label": "Points for Win",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "2 Points",
+                      "id": "mat-select-4",
+                      "options": [
+                        "1 Point",
+                        "2 Points",
+                        "3 Points",
+                        "4 Points",
+                        "5 Points",
+                        "6 Points",
+                        "7 Points",
+                        "8 Points",
+                        "9 Points",
+                        "10 Points",
+                        "11 Points",
+                        "12 Points",
+                        "13 Points",
+                        "14 Points",
+                        "15 Points",
+                        "16 Points",
+                        "17 Points",
+                        "18 Points",
+                        "19 Points",
+                        "20 Points",
+                        "21 Points",
+                        "22 Points",
+                        "23 Points",
+                        "24 Points",
+                        "25 Points",
+                        "26 Points",
+                        "27 Points",
+                        "28 Points",
+                        "29 Points",
+                        "30 Points",
+                        "31 Points",
+                        "32 Points",
+                        "33 Points",
+                        "34 Points",
+                        "35 Points",
+                        "36 Points",
+                        "37 Points",
+                        "38 Points",
+                        "39 Points",
+                        "40 Points",
+                        "41 Points",
+                        "42 Points",
+                        "43 Points",
+                        "44 Points",
+                        "45 Points",
+                        "46 Points",
+                        "47 Points",
+                        "48 Points",
+                        "49 Points",
+                        "50 Points",
+                        "51 Points",
+                        "52 Points",
+                        "53 Points",
+                        "54 Points",
+                        "55 Points",
+                        "56 Points",
+                        "57 Points",
+                        "58 Points",
+                        "59 Points",
+                        "60 Points",
+                        "61 Points",
+                        "62 Points",
+                        "63 Points",
+                        "64 Points",
+                        "65 Points",
+                        "66 Points",
+                        "67 Points",
+                        "68 Points",
+                        "69 Points",
+                        "70 Points",
+                        "71 Points",
+                        "72 Points",
+                        "73 Points",
+                        "74 Points",
+                        "75 Points",
+                        "76 Points",
+                        "77 Points",
+                        "78 Points",
+                        "79 Points",
+                        "80 Points",
+                        "81 Points",
+                        "82 Points",
+                        "83 Points",
+                        "84 Points",
+                        "85 Points",
+                        "86 Points",
+                        "87 Points",
+                        "88 Points",
+                        "89 Points",
+                        "90 Points",
+                        "91 Points",
+                        "92 Points",
+                        "93 Points",
+                        "94 Points",
+                        "95 Points",
+                        "96 Points",
+                        "97 Points",
+                        "98 Points",
+                        "99 Points",
+                        "100 Points"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Point",
+                      "id": "mat-select-8",
+                      "options": "ERR locator.click: Timeout 3000ms exceeded."
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for scarce matches",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bye",
+              "help": "If a player/team is not playing in a round due to an uneven number of participants, a bye will be assigned. A bye will be rated as a won game, were the notional opponent scores half of the points.",
+              "rows": [
+                {
+                  "label": "Rate Byes",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Disciplines",
+              "help": "Disciplines are several games in one match. If teams should play a double and single match or Foosball and Ping Pong (etc.) in one match, a discipline can be created for each of them.",
+              "rows": [
+                {
+                  "label": "Disciplines",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Add Participants",
+          "participantTypes": [
+            {
+              "cls": "name-mode z-depth-1 hoverable teams image-teams-after ng-star-inserted",
+              "name": "Team Names",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Team Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Team Names\nclose\nTeam Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable single image-players-after ng-star-inserted",
+              "name": "Single Players",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Single Players\nclose\nPlayer Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable byp image-dyp-after ng-star-inserted",
+              "name": "Doubles",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Teams",
+                    "help": ""
+                  }
+                ],
+                "inputs": [
+                  "text",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Doubles\nclose\nTeams\n1\nadd"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable dyp image-dyp-after ng-star-inserted",
+              "name": "Draw Your Partner",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "A and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step."
+                  }
+                ],
+                "inputs": [
+                  "checkbox",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Draw Your Partner\nclose\nPlayer Names\nexpand_more\n\nA and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step.\n\nSet Players\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            }
+          ]
+        },
+        {
+          "step": "after participants (first type, 8 entries)",
+          "url": "/new",
+          "h1": "Create Groups",
+          "modal": null
+        }
+      ],
+      "explanation": "Round Robin\nclose\nThe classic mode for almost every sport. The teams are divided into groups and each team plays against each other of the same group. If all teams are assigned to the same group, every team is playing against each other. If you aren’t yet exhausted, you can start another round.\n\nA elimination round which is set according to the placement in the group, can be started at any time.\nParticipants\n\nSingle, Teams, DYP (Draw your Partner)\n\nVery good for....\nlarge tournaments.\na qualifying before an elimination round.\nseparating good player in to different groups.\nAlso known as:\n\nAll-Play-All, League-System\n\nSELECT THIS MODE"
+    },
+    {
+      "name": "Double Elimination",
+      "steps": [
+        {
+          "step": "Tournament Settings",
+          "sections": [
+            {
+              "title": "Tables",
+              "help": "Tables can be added or deactivated during the tournament.",
+              "rows": [
+                {
+                  "label": "Number of Tables",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Table",
+                      "id": "mat-select-0",
+                      "options": [
+                        "1 Table",
+                        "2 Tables",
+                        "3 Tables",
+                        "4 Tables",
+                        "5 Tables",
+                        "6 Tables",
+                        "7 Tables",
+                        "8 Tables",
+                        "9 Tables",
+                        "10 Tables",
+                        "11 Tables",
+                        "12 Tables",
+                        "13 Tables",
+                        "14 Tables",
+                        "15 Tables",
+                        "16 Tables",
+                        "17 Tables",
+                        "18 Tables",
+                        "19 Tables",
+                        "20 Tables",
+                        "21 Tables",
+                        "22 Tables",
+                        "23 Tables",
+                        "24 Tables",
+                        "25 Tables",
+                        "26 Tables",
+                        "27 Tables",
+                        "28 Tables",
+                        "29 Tables",
+                        "30 Tables",
+                        "31 Tables",
+                        "32 Tables",
+                        "33 Tables",
+                        "34 Tables",
+                        "35 Tables",
+                        "36 Tables",
+                        "37 Tables",
+                        "38 Tables",
+                        "39 Tables",
+                        "40 Tables",
+                        "41 Tables",
+                        "42 Tables",
+                        "43 Tables",
+                        "44 Tables",
+                        "45 Tables",
+                        "46 Tables",
+                        "47 Tables",
+                        "48 Tables",
+                        "49 Tables",
+                        "50 Tables",
+                        "51 Tables",
+                        "52 Tables",
+                        "53 Tables",
+                        "54 Tables",
+                        "55 Tables",
+                        "56 Tables",
+                        "57 Tables",
+                        "58 Tables",
+                        "59 Tables",
+                        "60 Tables",
+                        "61 Tables",
+                        "62 Tables",
+                        "63 Tables",
+                        "64 Tables",
+                        "65 Tables",
+                        "66 Tables",
+                        "67 Tables",
+                        "68 Tables",
+                        "69 Tables",
+                        "70 Tables",
+                        "71 Tables",
+                        "72 Tables",
+                        "73 Tables",
+                        "74 Tables",
+                        "75 Tables",
+                        "76 Tables",
+                        "77 Tables",
+                        "78 Tables",
+                        "79 Tables",
+                        "80 Tables",
+                        "81 Tables",
+                        "82 Tables",
+                        "83 Tables",
+                        "84 Tables",
+                        "85 Tables",
+                        "86 Tables",
+                        "87 Tables",
+                        "88 Tables",
+                        "89 Tables",
+                        "90 Tables",
+                        "91 Tables",
+                        "92 Tables",
+                        "93 Tables",
+                        "94 Tables",
+                        "95 Tables",
+                        "96 Tables",
+                        "97 Tables",
+                        "98 Tables",
+                        "99 Tables",
+                        "100 Tables",
+                        "101 Tables",
+                        "102 Tables",
+                        "103 Tables",
+                        "104 Tables",
+                        "105 Tables",
+                        "106 Tables",
+                        "107 Tables",
+                        "108 Tables",
+                        "109 Tables",
+                        "110 Tables",
+                        "111 Tables",
+                        "112 Tables",
+                        "113 Tables",
+                        "114 Tables",
+                        "115 Tables",
+                        "116 Tables",
+                        "117 Tables",
+                        "118 Tables",
+                        "119 Tables",
+                        "120 Tables",
+                        "121 Tables",
+                        "122 Tables",
+                        "123 Tables",
+                        "124 Tables",
+                        "125 Tables",
+                        "126 Tables",
+                        "127 Tables",
+                        "128 Tables",
+                        "129 Tables",
+                        "130 Tables",
+                        "131 Tables",
+                        "132 Tables",
+                        "133 Tables",
+                        "134 Tables",
+                        "135 Tables",
+                        "136 Tables",
+                        "137 Tables",
+                        "138 Tables",
+                        "139 Tables",
+                        "140 Tables",
+                        "141 Tables",
+                        "142 Tables",
+                        "143 Tables",
+                        "144 Tables",
+                        "145 Tables",
+                        "146 Tables",
+                        "147 Tables",
+                        "148 Tables",
+                        "149 Tables",
+                        "150 Tables",
+                        "151 Tables",
+                        "152 Tables",
+                        "153 Tables",
+                        "154 Tables",
+                        "155 Tables",
+                        "156 Tables",
+                        "157 Tables",
+                        "158 Tables",
+                        "159 Tables",
+                        "160 Tables",
+                        "161 Tables",
+                        "162 Tables",
+                        "163 Tables",
+                        "164 Tables",
+                        "165 Tables",
+                        "166 Tables",
+                        "167 Tables",
+                        "168 Tables",
+                        "169 Tables",
+                        "170 Tables",
+                        "171 Tables",
+                        "172 Tables",
+                        "173 Tables",
+                        "174 Tables",
+                        "175 Tables",
+                        "176 Tables",
+                        "177 Tables",
+                        "178 Tables",
+                        "179 Tables",
+                        "180 Tables",
+                        "181 Tables",
+                        "182 Tables",
+                        "183 Tables",
+                        "184 Tables",
+                        "185 Tables",
+                        "186 Tables",
+                        "187 Tables",
+                        "188 Tables",
+                        "189 Tables",
+                        "190 Tables",
+                        "191 Tables",
+                        "192 Tables",
+                        "193 Tables",
+                        "194 Tables",
+                        "195 Tables",
+                        "196 Tables",
+                        "197 Tables",
+                        "198 Tables",
+                        "199 Tables",
+                        "200 Tables"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Goals",
+              "help": "If 'Quick Entry' is selected, you can only choose the winning team or draw. This option can be changed before starting the elimination system. 'Goals for Win' can be changed during the tournament.",
+              "rows": [
+                {
+                  "label": "Quick Entry",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Quick Entry",
+                      "on": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Goals to Win7 Goals",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Goals to Win",
+                      "on": true
+                    },
+                    {
+                      "type": "select",
+                      "value": "7 Goals",
+                      "id": "mat-select-4",
+                      "options": [
+                        "1 Goal",
+                        "2 Goals",
+                        "3 Goals",
+                        "4 Goals",
+                        "5 Goals",
+                        "6 Goals",
+                        "7 Goals",
+                        "8 Goals",
+                        "9 Goals",
+                        "10 Goals",
+                        "11 Goals",
+                        "12 Goals",
+                        "13 Goals",
+                        "14 Goals",
+                        "15 Goals",
+                        "16 Goals",
+                        "17 Goals",
+                        "18 Goals",
+                        "19 Goals",
+                        "20 Goals",
+                        "21 Goals",
+                        "22 Goals",
+                        "23 Goals",
+                        "24 Goals",
+                        "25 Goals",
+                        "26 Goals",
+                        "27 Goals",
+                        "28 Goals",
+                        "29 Goals",
+                        "30 Goals",
+                        "31 Goals",
+                        "32 Goals",
+                        "33 Goals",
+                        "34 Goals",
+                        "35 Goals",
+                        "36 Goals",
+                        "37 Goals",
+                        "38 Goals",
+                        "39 Goals",
+                        "40 Goals",
+                        "41 Goals",
+                        "42 Goals",
+                        "43 Goals",
+                        "44 Goals",
+                        "45 Goals",
+                        "46 Goals",
+                        "47 Goals",
+                        "48 Goals",
+                        "49 Goals",
+                        "50 Goals",
+                        "51 Goals",
+                        "52 Goals",
+                        "53 Goals",
+                        "54 Goals",
+                        "55 Goals",
+                        "56 Goals",
+                        "57 Goals",
+                        "58 Goals",
+                        "59 Goals",
+                        "60 Goals",
+                        "61 Goals",
+                        "62 Goals",
+                        "63 Goals",
+                        "64 Goals",
+                        "65 Goals",
+                        "66 Goals",
+                        "67 Goals",
+                        "68 Goals",
+                        "69 Goals",
+                        "70 Goals",
+                        "71 Goals",
+                        "72 Goals",
+                        "73 Goals",
+                        "74 Goals",
+                        "75 Goals",
+                        "76 Goals",
+                        "77 Goals",
+                        "78 Goals",
+                        "79 Goals",
+                        "80 Goals",
+                        "81 Goals",
+                        "82 Goals",
+                        "83 Goals",
+                        "84 Goals",
+                        "85 Goals",
+                        "86 Goals",
+                        "87 Goals",
+                        "88 Goals",
+                        "89 Goals",
+                        "90 Goals",
+                        "91 Goals",
+                        "92 Goals",
+                        "93 Goals",
+                        "94 Goals",
+                        "95 Goals",
+                        "96 Goals",
+                        "97 Goals",
+                        "98 Goals",
+                        "99 Goals",
+                        "100 Goals"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "checkbox",
+                      "label": "Draw",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Winning Sets",
+              "help": "",
+              "rows": [
+                {
+                  "label": "Winning Sets",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Set",
+                      "id": "mat-select-2",
+                      "options": [
+                        "1 Set",
+                        "2 Sets",
+                        "3 Sets",
+                        "4 Sets",
+                        "5 Sets",
+                        "6 Sets",
+                        "7 Sets",
+                        "8 Sets",
+                        "9 Sets",
+                        "10 Sets"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Disciplines",
+              "help": "Disciplines are several games in one match. If teams should play a double and single match or Foosball and Ping Pong (etc.) in one match, a discipline can be created for each of them.",
+              "rows": [
+                {
+                  "label": "Disciplines",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Add Participants",
+          "participantTypes": [
+            {
+              "cls": "name-mode z-depth-1 hoverable teams image-teams-after ng-star-inserted",
+              "name": "Team Names",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Team Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Team Names\nclose\nTeam Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable single image-players-after ng-star-inserted",
+              "name": "Single Players",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Single Players\nclose\nPlayer Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable byp image-dyp-after ng-star-inserted",
+              "name": "Doubles",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Teams",
+                    "help": ""
+                  }
+                ],
+                "inputs": [
+                  "text",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Doubles\nclose\nTeams\n1\nadd"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable dyp image-dyp-after ng-star-inserted",
+              "name": "Draw Your Partner",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "A and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step."
+                  }
+                ],
+                "inputs": [
+                  "checkbox",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Draw Your Partner\nclose\nPlayer Names\nexpand_more\n\nA and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step.\n\nSet Players\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            }
+          ]
+        },
+        {
+          "step": "after participants (first type, 8 entries)",
+          "url": "/new",
+          "h1": "Create Elimination Bracket",
+          "modal": null
+        }
+      ],
+      "explanation": "Double Elimination\nclose\nThe basic idea of the double elimination is the same as the normal elimination. The difference is, that the participants get a second chance after loosing a match. Therefor a looser tree exist where all unlucky participants plays on. The one who wins here, will end up und the grand finale and has the chance to win the tournament.\nParticipants\n\nSingle, Teams, DYP (Draw your Partner)\n\nVery good for....\nfinding a clear winner.\na grand finale everyone wants to watch.\neveryone who thinks that being kicked out after one lost match, is unfair.\nAlso known as:\n\nDouble Knock-out, Double KO\n\nSELECT THIS MODE"
+    },
+    {
+      "name": "MonsterDYP",
+      "steps": [
+        {
+          "step": "Tournament Settings",
+          "sections": [
+            {
+              "title": "Tables",
+              "help": "Tables can be added or deactivated during the tournament.",
+              "rows": [
+                {
+                  "label": "Number of Tables",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Table",
+                      "id": "mat-select-0",
+                      "options": [
+                        "1 Table",
+                        "2 Tables",
+                        "3 Tables",
+                        "4 Tables",
+                        "5 Tables",
+                        "6 Tables",
+                        "7 Tables",
+                        "8 Tables",
+                        "9 Tables",
+                        "10 Tables",
+                        "11 Tables",
+                        "12 Tables",
+                        "13 Tables",
+                        "14 Tables",
+                        "15 Tables",
+                        "16 Tables",
+                        "17 Tables",
+                        "18 Tables",
+                        "19 Tables",
+                        "20 Tables",
+                        "21 Tables",
+                        "22 Tables",
+                        "23 Tables",
+                        "24 Tables",
+                        "25 Tables",
+                        "26 Tables",
+                        "27 Tables",
+                        "28 Tables",
+                        "29 Tables",
+                        "30 Tables",
+                        "31 Tables",
+                        "32 Tables",
+                        "33 Tables",
+                        "34 Tables",
+                        "35 Tables",
+                        "36 Tables",
+                        "37 Tables",
+                        "38 Tables",
+                        "39 Tables",
+                        "40 Tables",
+                        "41 Tables",
+                        "42 Tables",
+                        "43 Tables",
+                        "44 Tables",
+                        "45 Tables",
+                        "46 Tables",
+                        "47 Tables",
+                        "48 Tables",
+                        "49 Tables",
+                        "50 Tables",
+                        "51 Tables",
+                        "52 Tables",
+                        "53 Tables",
+                        "54 Tables",
+                        "55 Tables",
+                        "56 Tables",
+                        "57 Tables",
+                        "58 Tables",
+                        "59 Tables",
+                        "60 Tables",
+                        "61 Tables",
+                        "62 Tables",
+                        "63 Tables",
+                        "64 Tables",
+                        "65 Tables",
+                        "66 Tables",
+                        "67 Tables",
+                        "68 Tables",
+                        "69 Tables",
+                        "70 Tables",
+                        "71 Tables",
+                        "72 Tables",
+                        "73 Tables",
+                        "74 Tables",
+                        "75 Tables",
+                        "76 Tables",
+                        "77 Tables",
+                        "78 Tables",
+                        "79 Tables",
+                        "80 Tables",
+                        "81 Tables",
+                        "82 Tables",
+                        "83 Tables",
+                        "84 Tables",
+                        "85 Tables",
+                        "86 Tables",
+                        "87 Tables",
+                        "88 Tables",
+                        "89 Tables",
+                        "90 Tables",
+                        "91 Tables",
+                        "92 Tables",
+                        "93 Tables",
+                        "94 Tables",
+                        "95 Tables",
+                        "96 Tables",
+                        "97 Tables",
+                        "98 Tables",
+                        "99 Tables",
+                        "100 Tables",
+                        "101 Tables",
+                        "102 Tables",
+                        "103 Tables",
+                        "104 Tables",
+                        "105 Tables",
+                        "106 Tables",
+                        "107 Tables",
+                        "108 Tables",
+                        "109 Tables",
+                        "110 Tables",
+                        "111 Tables",
+                        "112 Tables",
+                        "113 Tables",
+                        "114 Tables",
+                        "115 Tables",
+                        "116 Tables",
+                        "117 Tables",
+                        "118 Tables",
+                        "119 Tables",
+                        "120 Tables",
+                        "121 Tables",
+                        "122 Tables",
+                        "123 Tables",
+                        "124 Tables",
+                        "125 Tables",
+                        "126 Tables",
+                        "127 Tables",
+                        "128 Tables",
+                        "129 Tables",
+                        "130 Tables",
+                        "131 Tables",
+                        "132 Tables",
+                        "133 Tables",
+                        "134 Tables",
+                        "135 Tables",
+                        "136 Tables",
+                        "137 Tables",
+                        "138 Tables",
+                        "139 Tables",
+                        "140 Tables",
+                        "141 Tables",
+                        "142 Tables",
+                        "143 Tables",
+                        "144 Tables",
+                        "145 Tables",
+                        "146 Tables",
+                        "147 Tables",
+                        "148 Tables",
+                        "149 Tables",
+                        "150 Tables",
+                        "151 Tables",
+                        "152 Tables",
+                        "153 Tables",
+                        "154 Tables",
+                        "155 Tables",
+                        "156 Tables",
+                        "157 Tables",
+                        "158 Tables",
+                        "159 Tables",
+                        "160 Tables",
+                        "161 Tables",
+                        "162 Tables",
+                        "163 Tables",
+                        "164 Tables",
+                        "165 Tables",
+                        "166 Tables",
+                        "167 Tables",
+                        "168 Tables",
+                        "169 Tables",
+                        "170 Tables",
+                        "171 Tables",
+                        "172 Tables",
+                        "173 Tables",
+                        "174 Tables",
+                        "175 Tables",
+                        "176 Tables",
+                        "177 Tables",
+                        "178 Tables",
+                        "179 Tables",
+                        "180 Tables",
+                        "181 Tables",
+                        "182 Tables",
+                        "183 Tables",
+                        "184 Tables",
+                        "185 Tables",
+                        "186 Tables",
+                        "187 Tables",
+                        "188 Tables",
+                        "189 Tables",
+                        "190 Tables",
+                        "191 Tables",
+                        "192 Tables",
+                        "193 Tables",
+                        "194 Tables",
+                        "195 Tables",
+                        "196 Tables",
+                        "197 Tables",
+                        "198 Tables",
+                        "199 Tables",
+                        "200 Tables"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Goals",
+              "help": "If 'Quick Entry' is selected, you can only choose the winning team or draw. This option can be changed before starting the elimination system. 'Goals for Win' can be changed during the tournament.",
+              "rows": [
+                {
+                  "label": "Quick Entry",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Quick Entry",
+                      "on": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Goals to Win7 Goals",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Goals to Win",
+                      "on": true
+                    },
+                    {
+                      "type": "select",
+                      "value": "7 Goals",
+                      "id": "mat-select-6",
+                      "options": [
+                        "1 Goal",
+                        "2 Goals",
+                        "3 Goals",
+                        "4 Goals",
+                        "5 Goals",
+                        "6 Goals",
+                        "7 Goals",
+                        "8 Goals",
+                        "9 Goals",
+                        "10 Goals",
+                        "11 Goals",
+                        "12 Goals",
+                        "13 Goals",
+                        "14 Goals",
+                        "15 Goals",
+                        "16 Goals",
+                        "17 Goals",
+                        "18 Goals",
+                        "19 Goals",
+                        "20 Goals",
+                        "21 Goals",
+                        "22 Goals",
+                        "23 Goals",
+                        "24 Goals",
+                        "25 Goals",
+                        "26 Goals",
+                        "27 Goals",
+                        "28 Goals",
+                        "29 Goals",
+                        "30 Goals",
+                        "31 Goals",
+                        "32 Goals",
+                        "33 Goals",
+                        "34 Goals",
+                        "35 Goals",
+                        "36 Goals",
+                        "37 Goals",
+                        "38 Goals",
+                        "39 Goals",
+                        "40 Goals",
+                        "41 Goals",
+                        "42 Goals",
+                        "43 Goals",
+                        "44 Goals",
+                        "45 Goals",
+                        "46 Goals",
+                        "47 Goals",
+                        "48 Goals",
+                        "49 Goals",
+                        "50 Goals",
+                        "51 Goals",
+                        "52 Goals",
+                        "53 Goals",
+                        "54 Goals",
+                        "55 Goals",
+                        "56 Goals",
+                        "57 Goals",
+                        "58 Goals",
+                        "59 Goals",
+                        "60 Goals",
+                        "61 Goals",
+                        "62 Goals",
+                        "63 Goals",
+                        "64 Goals",
+                        "65 Goals",
+                        "66 Goals",
+                        "67 Goals",
+                        "68 Goals",
+                        "69 Goals",
+                        "70 Goals",
+                        "71 Goals",
+                        "72 Goals",
+                        "73 Goals",
+                        "74 Goals",
+                        "75 Goals",
+                        "76 Goals",
+                        "77 Goals",
+                        "78 Goals",
+                        "79 Goals",
+                        "80 Goals",
+                        "81 Goals",
+                        "82 Goals",
+                        "83 Goals",
+                        "84 Goals",
+                        "85 Goals",
+                        "86 Goals",
+                        "87 Goals",
+                        "88 Goals",
+                        "89 Goals",
+                        "90 Goals",
+                        "91 Goals",
+                        "92 Goals",
+                        "93 Goals",
+                        "94 Goals",
+                        "95 Goals",
+                        "96 Goals",
+                        "97 Goals",
+                        "98 Goals",
+                        "99 Goals",
+                        "100 Goals"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "checkbox",
+                      "label": "Draw",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Winning Sets",
+              "help": "",
+              "rows": [
+                {
+                  "label": "Winning Sets",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Set",
+                      "id": "mat-select-2",
+                      "options": [
+                        "1 Set",
+                        "2 Sets",
+                        "3 Sets",
+                        "4 Sets",
+                        "5 Sets",
+                        "6 Sets",
+                        "7 Sets",
+                        "8 Sets",
+                        "9 Sets",
+                        "10 Sets"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Standings Points",
+              "help": "The 'points for scarce matches' setting allows points to be awarded, to the loser of a game, that has a scarce goal difference. For multiple sets or disciplines, all goals of that matches are added.",
+              "rows": [
+                {
+                  "label": "Points for Win",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "2 Points",
+                      "id": "mat-select-4",
+                      "options": [
+                        "1 Point",
+                        "2 Points",
+                        "3 Points",
+                        "4 Points",
+                        "5 Points",
+                        "6 Points",
+                        "7 Points",
+                        "8 Points",
+                        "9 Points",
+                        "10 Points",
+                        "11 Points",
+                        "12 Points",
+                        "13 Points",
+                        "14 Points",
+                        "15 Points",
+                        "16 Points",
+                        "17 Points",
+                        "18 Points",
+                        "19 Points",
+                        "20 Points",
+                        "21 Points",
+                        "22 Points",
+                        "23 Points",
+                        "24 Points",
+                        "25 Points",
+                        "26 Points",
+                        "27 Points",
+                        "28 Points",
+                        "29 Points",
+                        "30 Points",
+                        "31 Points",
+                        "32 Points",
+                        "33 Points",
+                        "34 Points",
+                        "35 Points",
+                        "36 Points",
+                        "37 Points",
+                        "38 Points",
+                        "39 Points",
+                        "40 Points",
+                        "41 Points",
+                        "42 Points",
+                        "43 Points",
+                        "44 Points",
+                        "45 Points",
+                        "46 Points",
+                        "47 Points",
+                        "48 Points",
+                        "49 Points",
+                        "50 Points",
+                        "51 Points",
+                        "52 Points",
+                        "53 Points",
+                        "54 Points",
+                        "55 Points",
+                        "56 Points",
+                        "57 Points",
+                        "58 Points",
+                        "59 Points",
+                        "60 Points",
+                        "61 Points",
+                        "62 Points",
+                        "63 Points",
+                        "64 Points",
+                        "65 Points",
+                        "66 Points",
+                        "67 Points",
+                        "68 Points",
+                        "69 Points",
+                        "70 Points",
+                        "71 Points",
+                        "72 Points",
+                        "73 Points",
+                        "74 Points",
+                        "75 Points",
+                        "76 Points",
+                        "77 Points",
+                        "78 Points",
+                        "79 Points",
+                        "80 Points",
+                        "81 Points",
+                        "82 Points",
+                        "83 Points",
+                        "84 Points",
+                        "85 Points",
+                        "86 Points",
+                        "87 Points",
+                        "88 Points",
+                        "89 Points",
+                        "90 Points",
+                        "91 Points",
+                        "92 Points",
+                        "93 Points",
+                        "94 Points",
+                        "95 Points",
+                        "96 Points",
+                        "97 Points",
+                        "98 Points",
+                        "99 Points",
+                        "100 Points"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Point",
+                      "id": "mat-select-8",
+                      "options": "ERR locator.click: Timeout 3000ms exceeded."
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for scarce matches",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bye",
+              "help": "If a player/team is not playing in a round due to an uneven number of participants, a bye will be assigned. A bye will be rated as a won game, were the notional opponent scores half of the points.",
+              "rows": [
+                {
+                  "label": "Rate Byes",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Disciplines",
+              "help": "Disciplines are several games in one match. If teams should play a double and single match or Foosball and Ping Pong (etc.) in one match, a discipline can be created for each of them.",
+              "rows": [
+                {
+                  "label": "Disciplines",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Add Participants",
+          "participantTypes": [],
+          "directPage": {
+            "h1": "Add Participants",
+            "text": "Add Participants\ninput\nshuffle_black\nchevron_left\nNEXT\nMix every round\nPlayer Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1",
+            "inputs": [
+              "text"
+            ]
+          }
+        },
+        {
+          "step": "after participants (first type, 8 entries)",
+          "url": "/new",
+          "h1": "Add Participants",
+          "modal": "That is one good-looking tournament!\n\nDo you want to give it a name? \nTournament Name\n\nCANCEL\nSELECT THIS MODE"
+        }
+      ],
+      "explanation": "MonsterDYP\nclose\nThis mode is a single-player mode. Each player gets a randomly assigned partner and plays against another random team. The attempt ist, that every player is playing once with each other in fair balanced matches. With every won game the winning team gets points and it’s all about fighting for the top position in the table. It is possible to add and remove player at any time.\nParticipants\n\nSingle\n\nVery good for....\na casual foosball evening with open end.\nfair and random matches.\nfinding the best player.\ngetting to know each other.\ninclude beginners in the tournament.\nAlso known as:\n\nFair4All, Random DYP\n\nSELECT THIS MODE"
+    },
+    {
+      "name": "Last One Standing",
+      "steps": [
+        {
+          "step": "Tournament Settings",
+          "sections": [
+            {
+              "title": "Last One Standing",
+              "help": "Player will lose a life with every lost match. A player without any lives left, will drop out.",
+              "rows": [
+                {
+                  "label": "Number of Lives",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "3 Lives",
+                      "id": "mat-select-2",
+                      "options": [
+                        "1 Life",
+                        "2 Lives",
+                        "3 Lives",
+                        "4 Lives",
+                        "5 Lives",
+                        "6 Lives",
+                        "7 Lives",
+                        "8 Lives",
+                        "9 Lives",
+                        "10 Lives"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tables",
+              "help": "Tables can be added or deactivated during the tournament.",
+              "rows": [
+                {
+                  "label": "Number of Tables",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Table",
+                      "id": "mat-select-0",
+                      "options": [
+                        "1 Table",
+                        "2 Tables",
+                        "3 Tables",
+                        "4 Tables",
+                        "5 Tables",
+                        "6 Tables",
+                        "7 Tables",
+                        "8 Tables",
+                        "9 Tables",
+                        "10 Tables",
+                        "11 Tables",
+                        "12 Tables",
+                        "13 Tables",
+                        "14 Tables",
+                        "15 Tables",
+                        "16 Tables",
+                        "17 Tables",
+                        "18 Tables",
+                        "19 Tables",
+                        "20 Tables",
+                        "21 Tables",
+                        "22 Tables",
+                        "23 Tables",
+                        "24 Tables",
+                        "25 Tables",
+                        "26 Tables",
+                        "27 Tables",
+                        "28 Tables",
+                        "29 Tables",
+                        "30 Tables",
+                        "31 Tables",
+                        "32 Tables",
+                        "33 Tables",
+                        "34 Tables",
+                        "35 Tables",
+                        "36 Tables",
+                        "37 Tables",
+                        "38 Tables",
+                        "39 Tables",
+                        "40 Tables",
+                        "41 Tables",
+                        "42 Tables",
+                        "43 Tables",
+                        "44 Tables",
+                        "45 Tables",
+                        "46 Tables",
+                        "47 Tables",
+                        "48 Tables",
+                        "49 Tables",
+                        "50 Tables",
+                        "51 Tables",
+                        "52 Tables",
+                        "53 Tables",
+                        "54 Tables",
+                        "55 Tables",
+                        "56 Tables",
+                        "57 Tables",
+                        "58 Tables",
+                        "59 Tables",
+                        "60 Tables",
+                        "61 Tables",
+                        "62 Tables",
+                        "63 Tables",
+                        "64 Tables",
+                        "65 Tables",
+                        "66 Tables",
+                        "67 Tables",
+                        "68 Tables",
+                        "69 Tables",
+                        "70 Tables",
+                        "71 Tables",
+                        "72 Tables",
+                        "73 Tables",
+                        "74 Tables",
+                        "75 Tables",
+                        "76 Tables",
+                        "77 Tables",
+                        "78 Tables",
+                        "79 Tables",
+                        "80 Tables",
+                        "81 Tables",
+                        "82 Tables",
+                        "83 Tables",
+                        "84 Tables",
+                        "85 Tables",
+                        "86 Tables",
+                        "87 Tables",
+                        "88 Tables",
+                        "89 Tables",
+                        "90 Tables",
+                        "91 Tables",
+                        "92 Tables",
+                        "93 Tables",
+                        "94 Tables",
+                        "95 Tables",
+                        "96 Tables",
+                        "97 Tables",
+                        "98 Tables",
+                        "99 Tables",
+                        "100 Tables",
+                        "101 Tables",
+                        "102 Tables",
+                        "103 Tables",
+                        "104 Tables",
+                        "105 Tables",
+                        "106 Tables",
+                        "107 Tables",
+                        "108 Tables",
+                        "109 Tables",
+                        "110 Tables",
+                        "111 Tables",
+                        "112 Tables",
+                        "113 Tables",
+                        "114 Tables",
+                        "115 Tables",
+                        "116 Tables",
+                        "117 Tables",
+                        "118 Tables",
+                        "119 Tables",
+                        "120 Tables",
+                        "121 Tables",
+                        "122 Tables",
+                        "123 Tables",
+                        "124 Tables",
+                        "125 Tables",
+                        "126 Tables",
+                        "127 Tables",
+                        "128 Tables",
+                        "129 Tables",
+                        "130 Tables",
+                        "131 Tables",
+                        "132 Tables",
+                        "133 Tables",
+                        "134 Tables",
+                        "135 Tables",
+                        "136 Tables",
+                        "137 Tables",
+                        "138 Tables",
+                        "139 Tables",
+                        "140 Tables",
+                        "141 Tables",
+                        "142 Tables",
+                        "143 Tables",
+                        "144 Tables",
+                        "145 Tables",
+                        "146 Tables",
+                        "147 Tables",
+                        "148 Tables",
+                        "149 Tables",
+                        "150 Tables",
+                        "151 Tables",
+                        "152 Tables",
+                        "153 Tables",
+                        "154 Tables",
+                        "155 Tables",
+                        "156 Tables",
+                        "157 Tables",
+                        "158 Tables",
+                        "159 Tables",
+                        "160 Tables",
+                        "161 Tables",
+                        "162 Tables",
+                        "163 Tables",
+                        "164 Tables",
+                        "165 Tables",
+                        "166 Tables",
+                        "167 Tables",
+                        "168 Tables",
+                        "169 Tables",
+                        "170 Tables",
+                        "171 Tables",
+                        "172 Tables",
+                        "173 Tables",
+                        "174 Tables",
+                        "175 Tables",
+                        "176 Tables",
+                        "177 Tables",
+                        "178 Tables",
+                        "179 Tables",
+                        "180 Tables",
+                        "181 Tables",
+                        "182 Tables",
+                        "183 Tables",
+                        "184 Tables",
+                        "185 Tables",
+                        "186 Tables",
+                        "187 Tables",
+                        "188 Tables",
+                        "189 Tables",
+                        "190 Tables",
+                        "191 Tables",
+                        "192 Tables",
+                        "193 Tables",
+                        "194 Tables",
+                        "195 Tables",
+                        "196 Tables",
+                        "197 Tables",
+                        "198 Tables",
+                        "199 Tables",
+                        "200 Tables"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Goals",
+              "help": "If 'Quick Entry' is selected, you can only choose the winning team or draw. This option can be changed before starting the elimination system. 'Goals for Win' can be changed during the tournament.",
+              "rows": [
+                {
+                  "label": "Quick Entry",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Quick Entry",
+                      "on": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Goals to Win7 Goals",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Goals to Win",
+                      "on": true
+                    },
+                    {
+                      "type": "select",
+                      "value": "7 Goals",
+                      "id": "mat-select-8",
+                      "options": [
+                        "1 Goal",
+                        "2 Goals",
+                        "3 Goals",
+                        "4 Goals",
+                        "5 Goals",
+                        "6 Goals",
+                        "7 Goals",
+                        "8 Goals",
+                        "9 Goals",
+                        "10 Goals",
+                        "11 Goals",
+                        "12 Goals",
+                        "13 Goals",
+                        "14 Goals",
+                        "15 Goals",
+                        "16 Goals",
+                        "17 Goals",
+                        "18 Goals",
+                        "19 Goals",
+                        "20 Goals",
+                        "21 Goals",
+                        "22 Goals",
+                        "23 Goals",
+                        "24 Goals",
+                        "25 Goals",
+                        "26 Goals",
+                        "27 Goals",
+                        "28 Goals",
+                        "29 Goals",
+                        "30 Goals",
+                        "31 Goals",
+                        "32 Goals",
+                        "33 Goals",
+                        "34 Goals",
+                        "35 Goals",
+                        "36 Goals",
+                        "37 Goals",
+                        "38 Goals",
+                        "39 Goals",
+                        "40 Goals",
+                        "41 Goals",
+                        "42 Goals",
+                        "43 Goals",
+                        "44 Goals",
+                        "45 Goals",
+                        "46 Goals",
+                        "47 Goals",
+                        "48 Goals",
+                        "49 Goals",
+                        "50 Goals",
+                        "51 Goals",
+                        "52 Goals",
+                        "53 Goals",
+                        "54 Goals",
+                        "55 Goals",
+                        "56 Goals",
+                        "57 Goals",
+                        "58 Goals",
+                        "59 Goals",
+                        "60 Goals",
+                        "61 Goals",
+                        "62 Goals",
+                        "63 Goals",
+                        "64 Goals",
+                        "65 Goals",
+                        "66 Goals",
+                        "67 Goals",
+                        "68 Goals",
+                        "69 Goals",
+                        "70 Goals",
+                        "71 Goals",
+                        "72 Goals",
+                        "73 Goals",
+                        "74 Goals",
+                        "75 Goals",
+                        "76 Goals",
+                        "77 Goals",
+                        "78 Goals",
+                        "79 Goals",
+                        "80 Goals",
+                        "81 Goals",
+                        "82 Goals",
+                        "83 Goals",
+                        "84 Goals",
+                        "85 Goals",
+                        "86 Goals",
+                        "87 Goals",
+                        "88 Goals",
+                        "89 Goals",
+                        "90 Goals",
+                        "91 Goals",
+                        "92 Goals",
+                        "93 Goals",
+                        "94 Goals",
+                        "95 Goals",
+                        "96 Goals",
+                        "97 Goals",
+                        "98 Goals",
+                        "99 Goals",
+                        "100 Goals"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "checkbox",
+                      "label": "Draw",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Winning Sets",
+              "help": "",
+              "rows": [
+                {
+                  "label": "Winning Sets",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Set",
+                      "id": "mat-select-4",
+                      "options": [
+                        "1 Set",
+                        "2 Sets",
+                        "3 Sets",
+                        "4 Sets",
+                        "5 Sets",
+                        "6 Sets",
+                        "7 Sets",
+                        "8 Sets",
+                        "9 Sets",
+                        "10 Sets"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Standings Points",
+              "help": "The 'points for scarce matches' setting allows points to be awarded, to the loser of a game, that has a scarce goal difference. For multiple sets or disciplines, all goals of that matches are added.",
+              "rows": [
+                {
+                  "label": "Points for Win",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "2 Points",
+                      "id": "mat-select-6",
+                      "options": [
+                        "1 Point",
+                        "2 Points",
+                        "3 Points",
+                        "4 Points",
+                        "5 Points",
+                        "6 Points",
+                        "7 Points",
+                        "8 Points",
+                        "9 Points",
+                        "10 Points",
+                        "11 Points",
+                        "12 Points",
+                        "13 Points",
+                        "14 Points",
+                        "15 Points",
+                        "16 Points",
+                        "17 Points",
+                        "18 Points",
+                        "19 Points",
+                        "20 Points",
+                        "21 Points",
+                        "22 Points",
+                        "23 Points",
+                        "24 Points",
+                        "25 Points",
+                        "26 Points",
+                        "27 Points",
+                        "28 Points",
+                        "29 Points",
+                        "30 Points",
+                        "31 Points",
+                        "32 Points",
+                        "33 Points",
+                        "34 Points",
+                        "35 Points",
+                        "36 Points",
+                        "37 Points",
+                        "38 Points",
+                        "39 Points",
+                        "40 Points",
+                        "41 Points",
+                        "42 Points",
+                        "43 Points",
+                        "44 Points",
+                        "45 Points",
+                        "46 Points",
+                        "47 Points",
+                        "48 Points",
+                        "49 Points",
+                        "50 Points",
+                        "51 Points",
+                        "52 Points",
+                        "53 Points",
+                        "54 Points",
+                        "55 Points",
+                        "56 Points",
+                        "57 Points",
+                        "58 Points",
+                        "59 Points",
+                        "60 Points",
+                        "61 Points",
+                        "62 Points",
+                        "63 Points",
+                        "64 Points",
+                        "65 Points",
+                        "66 Points",
+                        "67 Points",
+                        "68 Points",
+                        "69 Points",
+                        "70 Points",
+                        "71 Points",
+                        "72 Points",
+                        "73 Points",
+                        "74 Points",
+                        "75 Points",
+                        "76 Points",
+                        "77 Points",
+                        "78 Points",
+                        "79 Points",
+                        "80 Points",
+                        "81 Points",
+                        "82 Points",
+                        "83 Points",
+                        "84 Points",
+                        "85 Points",
+                        "86 Points",
+                        "87 Points",
+                        "88 Points",
+                        "89 Points",
+                        "90 Points",
+                        "91 Points",
+                        "92 Points",
+                        "93 Points",
+                        "94 Points",
+                        "95 Points",
+                        "96 Points",
+                        "97 Points",
+                        "98 Points",
+                        "99 Points",
+                        "100 Points"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Point",
+                      "id": "mat-select-10",
+                      "options": "ERR locator.click: Timeout 3000ms exceeded."
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for scarce matches",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bye",
+              "help": "If a player/team is not playing in a round due to an uneven number of participants, a bye will be assigned. A bye will be rated as a won game, were the notional opponent scores half of the points.",
+              "rows": [
+                {
+                  "label": "Rate Byes",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Disciplines",
+              "help": "Disciplines are several games in one match. If teams should play a double and single match or Foosball and Ping Pong (etc.) in one match, a discipline can be created for each of them.",
+              "rows": [
+                {
+                  "label": "Disciplines",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Add Participants",
+          "participantTypes": [
+            {
+              "cls": "name-mode z-depth-1 hoverable mdyp image-mdyp-after ng-star-inserted",
+              "name": "Mix every round",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Mix every round\nclose\nPlayer Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable teams image-teams-after ng-star-inserted",
+              "name": "Team Names",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Team Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Team Names\nclose\nTeam Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable single image-players-after ng-star-inserted",
+              "name": "Single Players",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Single Players\nclose\nPlayer Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable byp image-dyp-after ng-star-inserted",
+              "name": "Doubles",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Teams",
+                    "help": ""
+                  }
+                ],
+                "inputs": [
+                  "text",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Doubles\nclose\nTeams\n1\nadd"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable dyp image-dyp-after ng-star-inserted",
+              "name": "Draw Your Partner",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "A and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step."
+                  }
+                ],
+                "inputs": [
+                  "checkbox",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Draw Your Partner\nclose\nPlayer Names\nexpand_more\n\nA and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step.\n\nSet Players\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            }
+          ]
+        },
+        {
+          "step": "after participants (first type, 8 entries)",
+          "url": "/new",
+          "h1": "Add Participants",
+          "modal": "That is one good-looking tournament!\n\nDo you want to give it a name? \nTournament Name\n\nCANCEL\nSELECT THIS MODE"
+        }
+      ],
+      "explanation": "Last One Standing\nclose\nAs with MonsterDYP every player is playing for themselves. However it is not played for points, but for survival. Before the tournament starts, each player gets a fixes amount of lives that must be defended. Each round a new teammate is computed and you compete with another random team. The loser loses a life.\n\nOnce a player has no lives left, he is out of the tournament. At the end, the last three players are playing one-on-one until only the winner is alive.\nParticipants\n\nSingle, Teams, DYP (Draw your Partner)\n\nVery good for....\na casual foosball evening with a grand finale.\nfinding the best player.\ngetting to know each other.\ninclude beginners in the tournament.\nAlso known as:\n\nLast Survivor, King of the Hill, Last (Wo)man Standing\n\nSELECT THIS MODE"
+    },
+    {
+      "name": "Whist",
+      "steps": [
+        {
+          "step": "Tournament Settings",
+          "sections": [
+            {
+              "title": "Tables",
+              "help": "Tables can be added or deactivated during the tournament.",
+              "rows": [
+                {
+                  "label": "Number of Tables",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Table",
+                      "id": "mat-select-0",
+                      "options": [
+                        "1 Table",
+                        "2 Tables",
+                        "3 Tables",
+                        "4 Tables",
+                        "5 Tables",
+                        "6 Tables",
+                        "7 Tables",
+                        "8 Tables",
+                        "9 Tables",
+                        "10 Tables",
+                        "11 Tables",
+                        "12 Tables",
+                        "13 Tables",
+                        "14 Tables",
+                        "15 Tables",
+                        "16 Tables",
+                        "17 Tables",
+                        "18 Tables",
+                        "19 Tables",
+                        "20 Tables",
+                        "21 Tables",
+                        "22 Tables",
+                        "23 Tables",
+                        "24 Tables",
+                        "25 Tables",
+                        "26 Tables",
+                        "27 Tables",
+                        "28 Tables",
+                        "29 Tables",
+                        "30 Tables",
+                        "31 Tables",
+                        "32 Tables",
+                        "33 Tables",
+                        "34 Tables",
+                        "35 Tables",
+                        "36 Tables",
+                        "37 Tables",
+                        "38 Tables",
+                        "39 Tables",
+                        "40 Tables",
+                        "41 Tables",
+                        "42 Tables",
+                        "43 Tables",
+                        "44 Tables",
+                        "45 Tables",
+                        "46 Tables",
+                        "47 Tables",
+                        "48 Tables",
+                        "49 Tables",
+                        "50 Tables",
+                        "51 Tables",
+                        "52 Tables",
+                        "53 Tables",
+                        "54 Tables",
+                        "55 Tables",
+                        "56 Tables",
+                        "57 Tables",
+                        "58 Tables",
+                        "59 Tables",
+                        "60 Tables",
+                        "61 Tables",
+                        "62 Tables",
+                        "63 Tables",
+                        "64 Tables",
+                        "65 Tables",
+                        "66 Tables",
+                        "67 Tables",
+                        "68 Tables",
+                        "69 Tables",
+                        "70 Tables",
+                        "71 Tables",
+                        "72 Tables",
+                        "73 Tables",
+                        "74 Tables",
+                        "75 Tables",
+                        "76 Tables",
+                        "77 Tables",
+                        "78 Tables",
+                        "79 Tables",
+                        "80 Tables",
+                        "81 Tables",
+                        "82 Tables",
+                        "83 Tables",
+                        "84 Tables",
+                        "85 Tables",
+                        "86 Tables",
+                        "87 Tables",
+                        "88 Tables",
+                        "89 Tables",
+                        "90 Tables",
+                        "91 Tables",
+                        "92 Tables",
+                        "93 Tables",
+                        "94 Tables",
+                        "95 Tables",
+                        "96 Tables",
+                        "97 Tables",
+                        "98 Tables",
+                        "99 Tables",
+                        "100 Tables",
+                        "101 Tables",
+                        "102 Tables",
+                        "103 Tables",
+                        "104 Tables",
+                        "105 Tables",
+                        "106 Tables",
+                        "107 Tables",
+                        "108 Tables",
+                        "109 Tables",
+                        "110 Tables",
+                        "111 Tables",
+                        "112 Tables",
+                        "113 Tables",
+                        "114 Tables",
+                        "115 Tables",
+                        "116 Tables",
+                        "117 Tables",
+                        "118 Tables",
+                        "119 Tables",
+                        "120 Tables",
+                        "121 Tables",
+                        "122 Tables",
+                        "123 Tables",
+                        "124 Tables",
+                        "125 Tables",
+                        "126 Tables",
+                        "127 Tables",
+                        "128 Tables",
+                        "129 Tables",
+                        "130 Tables",
+                        "131 Tables",
+                        "132 Tables",
+                        "133 Tables",
+                        "134 Tables",
+                        "135 Tables",
+                        "136 Tables",
+                        "137 Tables",
+                        "138 Tables",
+                        "139 Tables",
+                        "140 Tables",
+                        "141 Tables",
+                        "142 Tables",
+                        "143 Tables",
+                        "144 Tables",
+                        "145 Tables",
+                        "146 Tables",
+                        "147 Tables",
+                        "148 Tables",
+                        "149 Tables",
+                        "150 Tables",
+                        "151 Tables",
+                        "152 Tables",
+                        "153 Tables",
+                        "154 Tables",
+                        "155 Tables",
+                        "156 Tables",
+                        "157 Tables",
+                        "158 Tables",
+                        "159 Tables",
+                        "160 Tables",
+                        "161 Tables",
+                        "162 Tables",
+                        "163 Tables",
+                        "164 Tables",
+                        "165 Tables",
+                        "166 Tables",
+                        "167 Tables",
+                        "168 Tables",
+                        "169 Tables",
+                        "170 Tables",
+                        "171 Tables",
+                        "172 Tables",
+                        "173 Tables",
+                        "174 Tables",
+                        "175 Tables",
+                        "176 Tables",
+                        "177 Tables",
+                        "178 Tables",
+                        "179 Tables",
+                        "180 Tables",
+                        "181 Tables",
+                        "182 Tables",
+                        "183 Tables",
+                        "184 Tables",
+                        "185 Tables",
+                        "186 Tables",
+                        "187 Tables",
+                        "188 Tables",
+                        "189 Tables",
+                        "190 Tables",
+                        "191 Tables",
+                        "192 Tables",
+                        "193 Tables",
+                        "194 Tables",
+                        "195 Tables",
+                        "196 Tables",
+                        "197 Tables",
+                        "198 Tables",
+                        "199 Tables",
+                        "200 Tables"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Goals",
+              "help": "If 'Quick Entry' is selected, you can only choose the winning team or draw. This option can be changed before starting the elimination system. 'Goals for Win' can be changed during the tournament.",
+              "rows": [
+                {
+                  "label": "Quick Entry",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Quick Entry",
+                      "on": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Goals to Win7 Goals",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Goals to Win",
+                      "on": true
+                    },
+                    {
+                      "type": "select",
+                      "value": "7 Goals",
+                      "id": "mat-select-6",
+                      "options": [
+                        "1 Goal",
+                        "2 Goals",
+                        "3 Goals",
+                        "4 Goals",
+                        "5 Goals",
+                        "6 Goals",
+                        "7 Goals",
+                        "8 Goals",
+                        "9 Goals",
+                        "10 Goals",
+                        "11 Goals",
+                        "12 Goals",
+                        "13 Goals",
+                        "14 Goals",
+                        "15 Goals",
+                        "16 Goals",
+                        "17 Goals",
+                        "18 Goals",
+                        "19 Goals",
+                        "20 Goals",
+                        "21 Goals",
+                        "22 Goals",
+                        "23 Goals",
+                        "24 Goals",
+                        "25 Goals",
+                        "26 Goals",
+                        "27 Goals",
+                        "28 Goals",
+                        "29 Goals",
+                        "30 Goals",
+                        "31 Goals",
+                        "32 Goals",
+                        "33 Goals",
+                        "34 Goals",
+                        "35 Goals",
+                        "36 Goals",
+                        "37 Goals",
+                        "38 Goals",
+                        "39 Goals",
+                        "40 Goals",
+                        "41 Goals",
+                        "42 Goals",
+                        "43 Goals",
+                        "44 Goals",
+                        "45 Goals",
+                        "46 Goals",
+                        "47 Goals",
+                        "48 Goals",
+                        "49 Goals",
+                        "50 Goals",
+                        "51 Goals",
+                        "52 Goals",
+                        "53 Goals",
+                        "54 Goals",
+                        "55 Goals",
+                        "56 Goals",
+                        "57 Goals",
+                        "58 Goals",
+                        "59 Goals",
+                        "60 Goals",
+                        "61 Goals",
+                        "62 Goals",
+                        "63 Goals",
+                        "64 Goals",
+                        "65 Goals",
+                        "66 Goals",
+                        "67 Goals",
+                        "68 Goals",
+                        "69 Goals",
+                        "70 Goals",
+                        "71 Goals",
+                        "72 Goals",
+                        "73 Goals",
+                        "74 Goals",
+                        "75 Goals",
+                        "76 Goals",
+                        "77 Goals",
+                        "78 Goals",
+                        "79 Goals",
+                        "80 Goals",
+                        "81 Goals",
+                        "82 Goals",
+                        "83 Goals",
+                        "84 Goals",
+                        "85 Goals",
+                        "86 Goals",
+                        "87 Goals",
+                        "88 Goals",
+                        "89 Goals",
+                        "90 Goals",
+                        "91 Goals",
+                        "92 Goals",
+                        "93 Goals",
+                        "94 Goals",
+                        "95 Goals",
+                        "96 Goals",
+                        "97 Goals",
+                        "98 Goals",
+                        "99 Goals",
+                        "100 Goals"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "checkbox",
+                      "label": "Draw",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Winning Sets",
+              "help": "",
+              "rows": [
+                {
+                  "label": "Winning Sets",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Set",
+                      "id": "mat-select-2",
+                      "options": [
+                        "1 Set",
+                        "2 Sets",
+                        "3 Sets",
+                        "4 Sets",
+                        "5 Sets",
+                        "6 Sets",
+                        "7 Sets",
+                        "8 Sets",
+                        "9 Sets",
+                        "10 Sets"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Standings Points",
+              "help": "The 'points for scarce matches' setting allows points to be awarded, to the loser of a game, that has a scarce goal difference. For multiple sets or disciplines, all goals of that matches are added.",
+              "rows": [
+                {
+                  "label": "Points for Win",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "2 Points",
+                      "id": "mat-select-4",
+                      "options": [
+                        "1 Point",
+                        "2 Points",
+                        "3 Points",
+                        "4 Points",
+                        "5 Points",
+                        "6 Points",
+                        "7 Points",
+                        "8 Points",
+                        "9 Points",
+                        "10 Points",
+                        "11 Points",
+                        "12 Points",
+                        "13 Points",
+                        "14 Points",
+                        "15 Points",
+                        "16 Points",
+                        "17 Points",
+                        "18 Points",
+                        "19 Points",
+                        "20 Points",
+                        "21 Points",
+                        "22 Points",
+                        "23 Points",
+                        "24 Points",
+                        "25 Points",
+                        "26 Points",
+                        "27 Points",
+                        "28 Points",
+                        "29 Points",
+                        "30 Points",
+                        "31 Points",
+                        "32 Points",
+                        "33 Points",
+                        "34 Points",
+                        "35 Points",
+                        "36 Points",
+                        "37 Points",
+                        "38 Points",
+                        "39 Points",
+                        "40 Points",
+                        "41 Points",
+                        "42 Points",
+                        "43 Points",
+                        "44 Points",
+                        "45 Points",
+                        "46 Points",
+                        "47 Points",
+                        "48 Points",
+                        "49 Points",
+                        "50 Points",
+                        "51 Points",
+                        "52 Points",
+                        "53 Points",
+                        "54 Points",
+                        "55 Points",
+                        "56 Points",
+                        "57 Points",
+                        "58 Points",
+                        "59 Points",
+                        "60 Points",
+                        "61 Points",
+                        "62 Points",
+                        "63 Points",
+                        "64 Points",
+                        "65 Points",
+                        "66 Points",
+                        "67 Points",
+                        "68 Points",
+                        "69 Points",
+                        "70 Points",
+                        "71 Points",
+                        "72 Points",
+                        "73 Points",
+                        "74 Points",
+                        "75 Points",
+                        "76 Points",
+                        "77 Points",
+                        "78 Points",
+                        "79 Points",
+                        "80 Points",
+                        "81 Points",
+                        "82 Points",
+                        "83 Points",
+                        "84 Points",
+                        "85 Points",
+                        "86 Points",
+                        "87 Points",
+                        "88 Points",
+                        "89 Points",
+                        "90 Points",
+                        "91 Points",
+                        "92 Points",
+                        "93 Points",
+                        "94 Points",
+                        "95 Points",
+                        "96 Points",
+                        "97 Points",
+                        "98 Points",
+                        "99 Points",
+                        "100 Points"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Point",
+                      "id": "mat-select-8",
+                      "options": "ERR locator.click: Timeout 3000ms exceeded."
+                    }
+                  ]
+                },
+                {
+                  "label": "Points for scarce matches",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bye",
+              "help": "If a player/team is not playing in a round due to an uneven number of participants, a bye will be assigned. A bye will be rated as a won game, were the notional opponent scores half of the points.",
+              "rows": [
+                {
+                  "label": "Rate Byes",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Disciplines",
+              "help": "Disciplines are several games in one match. If teams should play a double and single match or Foosball and Ping Pong (etc.) in one match, a discipline can be created for each of them.",
+              "rows": [
+                {
+                  "label": "Disciplines",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Add Participants",
+          "participantTypes": [],
+          "directPage": {
+            "h1": "Add Participants",
+            "text": "Add Participants\ninput\nshuffle_black\nchevron_left\nNEXT\nMix every round\nPlayer Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1",
+            "inputs": [
+              "text"
+            ]
+          }
+        },
+        {
+          "step": "after participants (first type, 8 entries)",
+          "url": "/new",
+          "h1": "Add Participants",
+          "modal": "That is one good-looking tournament!\n\nDo you want to give it a name? \nTournament Name\n\nCANCEL\nSELECT THIS MODE"
+        }
+      ],
+      "explanation": "Whist\nclose\nIn this tournament, every player exactly competes one time with each other player and exactly two times against each of the others. So this is the only single player mode that creates a fully balanced schedule. Unfortunately this mode can only be played with 4n and 4n+1 players. For example: 4,5, 8,9, 12,13, … ,100, 101.\n\nPerfect for smaller groups of the right size, that would like to make sure that every one gets the same chance.\nParticipants\n\nSingle\n\nVery good for....\nsmaller groups that always fight about the schedule.\ngetting to know each other.\nfinding the best player.\nAlso known as:\n\nIndividual-Pairs\n\nSELECT THIS MODE"
+    },
+    {
+      "name": "Elimination",
+      "steps": [
+        {
+          "step": "Tournament Settings",
+          "sections": [
+            {
+              "title": "Tables",
+              "help": "Tables can be added or deactivated during the tournament.",
+              "rows": [
+                {
+                  "label": "Number of Tables",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Table",
+                      "id": "mat-select-0",
+                      "options": [
+                        "1 Table",
+                        "2 Tables",
+                        "3 Tables",
+                        "4 Tables",
+                        "5 Tables",
+                        "6 Tables",
+                        "7 Tables",
+                        "8 Tables",
+                        "9 Tables",
+                        "10 Tables",
+                        "11 Tables",
+                        "12 Tables",
+                        "13 Tables",
+                        "14 Tables",
+                        "15 Tables",
+                        "16 Tables",
+                        "17 Tables",
+                        "18 Tables",
+                        "19 Tables",
+                        "20 Tables",
+                        "21 Tables",
+                        "22 Tables",
+                        "23 Tables",
+                        "24 Tables",
+                        "25 Tables",
+                        "26 Tables",
+                        "27 Tables",
+                        "28 Tables",
+                        "29 Tables",
+                        "30 Tables",
+                        "31 Tables",
+                        "32 Tables",
+                        "33 Tables",
+                        "34 Tables",
+                        "35 Tables",
+                        "36 Tables",
+                        "37 Tables",
+                        "38 Tables",
+                        "39 Tables",
+                        "40 Tables",
+                        "41 Tables",
+                        "42 Tables",
+                        "43 Tables",
+                        "44 Tables",
+                        "45 Tables",
+                        "46 Tables",
+                        "47 Tables",
+                        "48 Tables",
+                        "49 Tables",
+                        "50 Tables",
+                        "51 Tables",
+                        "52 Tables",
+                        "53 Tables",
+                        "54 Tables",
+                        "55 Tables",
+                        "56 Tables",
+                        "57 Tables",
+                        "58 Tables",
+                        "59 Tables",
+                        "60 Tables",
+                        "61 Tables",
+                        "62 Tables",
+                        "63 Tables",
+                        "64 Tables",
+                        "65 Tables",
+                        "66 Tables",
+                        "67 Tables",
+                        "68 Tables",
+                        "69 Tables",
+                        "70 Tables",
+                        "71 Tables",
+                        "72 Tables",
+                        "73 Tables",
+                        "74 Tables",
+                        "75 Tables",
+                        "76 Tables",
+                        "77 Tables",
+                        "78 Tables",
+                        "79 Tables",
+                        "80 Tables",
+                        "81 Tables",
+                        "82 Tables",
+                        "83 Tables",
+                        "84 Tables",
+                        "85 Tables",
+                        "86 Tables",
+                        "87 Tables",
+                        "88 Tables",
+                        "89 Tables",
+                        "90 Tables",
+                        "91 Tables",
+                        "92 Tables",
+                        "93 Tables",
+                        "94 Tables",
+                        "95 Tables",
+                        "96 Tables",
+                        "97 Tables",
+                        "98 Tables",
+                        "99 Tables",
+                        "100 Tables",
+                        "101 Tables",
+                        "102 Tables",
+                        "103 Tables",
+                        "104 Tables",
+                        "105 Tables",
+                        "106 Tables",
+                        "107 Tables",
+                        "108 Tables",
+                        "109 Tables",
+                        "110 Tables",
+                        "111 Tables",
+                        "112 Tables",
+                        "113 Tables",
+                        "114 Tables",
+                        "115 Tables",
+                        "116 Tables",
+                        "117 Tables",
+                        "118 Tables",
+                        "119 Tables",
+                        "120 Tables",
+                        "121 Tables",
+                        "122 Tables",
+                        "123 Tables",
+                        "124 Tables",
+                        "125 Tables",
+                        "126 Tables",
+                        "127 Tables",
+                        "128 Tables",
+                        "129 Tables",
+                        "130 Tables",
+                        "131 Tables",
+                        "132 Tables",
+                        "133 Tables",
+                        "134 Tables",
+                        "135 Tables",
+                        "136 Tables",
+                        "137 Tables",
+                        "138 Tables",
+                        "139 Tables",
+                        "140 Tables",
+                        "141 Tables",
+                        "142 Tables",
+                        "143 Tables",
+                        "144 Tables",
+                        "145 Tables",
+                        "146 Tables",
+                        "147 Tables",
+                        "148 Tables",
+                        "149 Tables",
+                        "150 Tables",
+                        "151 Tables",
+                        "152 Tables",
+                        "153 Tables",
+                        "154 Tables",
+                        "155 Tables",
+                        "156 Tables",
+                        "157 Tables",
+                        "158 Tables",
+                        "159 Tables",
+                        "160 Tables",
+                        "161 Tables",
+                        "162 Tables",
+                        "163 Tables",
+                        "164 Tables",
+                        "165 Tables",
+                        "166 Tables",
+                        "167 Tables",
+                        "168 Tables",
+                        "169 Tables",
+                        "170 Tables",
+                        "171 Tables",
+                        "172 Tables",
+                        "173 Tables",
+                        "174 Tables",
+                        "175 Tables",
+                        "176 Tables",
+                        "177 Tables",
+                        "178 Tables",
+                        "179 Tables",
+                        "180 Tables",
+                        "181 Tables",
+                        "182 Tables",
+                        "183 Tables",
+                        "184 Tables",
+                        "185 Tables",
+                        "186 Tables",
+                        "187 Tables",
+                        "188 Tables",
+                        "189 Tables",
+                        "190 Tables",
+                        "191 Tables",
+                        "192 Tables",
+                        "193 Tables",
+                        "194 Tables",
+                        "195 Tables",
+                        "196 Tables",
+                        "197 Tables",
+                        "198 Tables",
+                        "199 Tables",
+                        "200 Tables"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Goals",
+              "help": "If 'Quick Entry' is selected, you can only choose the winning team or draw. This option can be changed before starting the elimination system. 'Goals for Win' can be changed during the tournament.",
+              "rows": [
+                {
+                  "label": "Quick Entry",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Quick Entry",
+                      "on": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Goals to Win7 Goals",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "radio",
+                      "label": "Goals to Win",
+                      "on": true
+                    },
+                    {
+                      "type": "select",
+                      "value": "7 Goals",
+                      "id": "mat-select-4",
+                      "options": [
+                        "1 Goal",
+                        "2 Goals",
+                        "3 Goals",
+                        "4 Goals",
+                        "5 Goals",
+                        "6 Goals",
+                        "7 Goals",
+                        "8 Goals",
+                        "9 Goals",
+                        "10 Goals",
+                        "11 Goals",
+                        "12 Goals",
+                        "13 Goals",
+                        "14 Goals",
+                        "15 Goals",
+                        "16 Goals",
+                        "17 Goals",
+                        "18 Goals",
+                        "19 Goals",
+                        "20 Goals",
+                        "21 Goals",
+                        "22 Goals",
+                        "23 Goals",
+                        "24 Goals",
+                        "25 Goals",
+                        "26 Goals",
+                        "27 Goals",
+                        "28 Goals",
+                        "29 Goals",
+                        "30 Goals",
+                        "31 Goals",
+                        "32 Goals",
+                        "33 Goals",
+                        "34 Goals",
+                        "35 Goals",
+                        "36 Goals",
+                        "37 Goals",
+                        "38 Goals",
+                        "39 Goals",
+                        "40 Goals",
+                        "41 Goals",
+                        "42 Goals",
+                        "43 Goals",
+                        "44 Goals",
+                        "45 Goals",
+                        "46 Goals",
+                        "47 Goals",
+                        "48 Goals",
+                        "49 Goals",
+                        "50 Goals",
+                        "51 Goals",
+                        "52 Goals",
+                        "53 Goals",
+                        "54 Goals",
+                        "55 Goals",
+                        "56 Goals",
+                        "57 Goals",
+                        "58 Goals",
+                        "59 Goals",
+                        "60 Goals",
+                        "61 Goals",
+                        "62 Goals",
+                        "63 Goals",
+                        "64 Goals",
+                        "65 Goals",
+                        "66 Goals",
+                        "67 Goals",
+                        "68 Goals",
+                        "69 Goals",
+                        "70 Goals",
+                        "71 Goals",
+                        "72 Goals",
+                        "73 Goals",
+                        "74 Goals",
+                        "75 Goals",
+                        "76 Goals",
+                        "77 Goals",
+                        "78 Goals",
+                        "79 Goals",
+                        "80 Goals",
+                        "81 Goals",
+                        "82 Goals",
+                        "83 Goals",
+                        "84 Goals",
+                        "85 Goals",
+                        "86 Goals",
+                        "87 Goals",
+                        "88 Goals",
+                        "89 Goals",
+                        "90 Goals",
+                        "91 Goals",
+                        "92 Goals",
+                        "93 Goals",
+                        "94 Goals",
+                        "95 Goals",
+                        "96 Goals",
+                        "97 Goals",
+                        "98 Goals",
+                        "99 Goals",
+                        "100 Goals"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Draw",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "checkbox",
+                      "label": "Draw",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Winning Sets",
+              "help": "",
+              "rows": [
+                {
+                  "label": "Winning Sets",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "select",
+                      "value": "1 Set",
+                      "id": "mat-select-2",
+                      "options": [
+                        "1 Set",
+                        "2 Sets",
+                        "3 Sets",
+                        "4 Sets",
+                        "5 Sets",
+                        "6 Sets",
+                        "7 Sets",
+                        "8 Sets",
+                        "9 Sets",
+                        "10 Sets"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Disciplines",
+              "help": "Disciplines are several games in one match. If teams should play a double and single match or Foosball and Ping Pong (etc.) in one match, a discipline can be created for each of them.",
+              "rows": [
+                {
+                  "label": "Disciplines",
+                  "sub": "",
+                  "controls": [
+                    {
+                      "type": "toggle",
+                      "on": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Add Participants",
+          "participantTypes": [
+            {
+              "cls": "name-mode z-depth-1 hoverable teams image-teams-after ng-star-inserted",
+              "name": "Team Names",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Team Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Team Names\nclose\nTeam Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable single image-players-after ng-star-inserted",
+              "name": "Single Players",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "The order entered here, reflects the initial ranking in the table."
+                  }
+                ],
+                "inputs": [
+                  "text"
+                ],
+                "footer": "",
+                "text": "Single Players\nclose\nPlayer Names\nexpand_more\n\nThe order entered here, reflects the initial ranking in the table.\n\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable byp image-dyp-after ng-star-inserted",
+              "name": "Doubles",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Teams",
+                    "help": ""
+                  }
+                ],
+                "inputs": [
+                  "text",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Doubles\nclose\nTeams\n1\nadd"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            },
+            {
+              "cls": "name-mode z-depth-1 hoverable dyp image-dyp-after ng-star-inserted",
+              "name": "Draw Your Partner",
+              "popup": {
+                "headers": [
+                  {
+                    "title": "Player Names",
+                    "help": "A and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step."
+                  }
+                ],
+                "inputs": [
+                  "checkbox",
+                  "text"
+                ],
+                "footer": "",
+                "text": "Draw Your Partner\nclose\nPlayer Names\nexpand_more\n\nA and B players will most likely end up in one team. So it is possible to add attributes to players, e.g. amateur and pro; offence and defence. It will be possible to edit the teams in the next step.\n\nSet Players\n1"
+              },
+              "headerIcons": [
+                "input",
+                "shuffle_black",
+                "chevron_left"
+              ]
+            }
+          ]
+        },
+        {
+          "step": "after participants (first type, 8 entries)",
+          "url": "/new",
+          "h1": "Create Elimination Bracket",
+          "modal": null
+        }
+      ],
+      "explanation": "Elimination\nclose\nProbably everyone has seen a elimination tournament once in his lifetime. In every round, the losers of each match will be out of the tournament. The winners will play on in the next round until the grand finale of the two best participants. It is possible to play out the third and fourth place as well.\nParticipants\n\nSingle, Teams, DYP (Draw your Partner)\n\nVery good for....\nquick tournaments in short timeframe.\nfinding a clear winner.\na grand finale everyone wants to watch.\nAlso known as:\n\nKnock-out, Brackets\n\nSELECT THIS MODE"
+    }
+  ]
+}
