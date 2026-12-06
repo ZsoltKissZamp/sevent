@@ -38,13 +38,13 @@ export function PlayersPage() {
       </div>
       <div className="card stack" style={{ marginBottom: 16 }}>
         <div className="row">
-          <input className="input grow" placeholder={t('new_player_ph')} value={name} onChange={(e) => setName(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && add()} />
+          <input name="newPlayer" className="input grow" placeholder={t('new_player_ph')} value={name} onChange={(e) => setName(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && add()} />
           <button className="btn btn-primary" onClick={add} disabled={!name.trim()}>{t('add')}</button>
           <button className="btn" onClick={() => setBulk(bulk === null ? '' : null)}>{t('bulk')}</button>
         </div>
         {bulk !== null && (
           <div className="stack">
-            <textarea className="input" rows={5} placeholder={t('bulk_ph')} value={bulk} onChange={(e) => setBulk(e.target.value)} />
+            <textarea name="bulkPlayers" className="input" rows={5} placeholder={t('bulk_ph')} value={bulk} onChange={(e) => setBulk(e.target.value)} />
             <div className="row">
               <span className="sub grow">{t('bulk_note')}</span>
               <button
@@ -62,9 +62,9 @@ export function PlayersPage() {
       </div>
       <div className="card">
         <div className="row" style={{ marginBottom: 10 }}>
-          <input className="input grow" placeholder={t('search')} value={query} onChange={(e) => setQuery(e.target.value)} />
+          <input name="playerSearch" className="input grow" placeholder={t('search')} value={query} onChange={(e) => setQuery(e.target.value)} />
           <label className="row sub">
-            <input type="checkbox" checked={showArchived} onChange={(e) => setShowArchived(e.target.checked)} /> {t('show_archived')}
+            <input name="showArchived" type="checkbox" checked={showArchived} onChange={(e) => setShowArchived(e.target.checked)} /> {t('show_archived')}
           </label>
         </div>
         {list.length === 0 ? (
@@ -88,7 +88,7 @@ export function PlayersPage() {
                 return (
                   <tr key={p.id} className={p.archived ? 'dim' : ''}>
                     <td>
-                      <input
+                      <input name="playerName"
                         className="input"
                         defaultValue={p.name}
                         onBlur={(e) => e.target.value.trim() && e.target.value !== p.name && updatePlayer(p.id, { name: e.target.value.trim() })}
@@ -102,7 +102,7 @@ export function PlayersPage() {
                       </div>
                     </td>
                     <td className="opt">
-                      <select className="input input-sm" value={p.position} onChange={(e) => updatePlayer(p.id, { position: e.target.value as Position })}>
+                      <select name="playerPosition" className="input input-sm" value={p.position} onChange={(e) => updatePlayer(p.id, { position: e.target.value as Position })}>
                         {Object.entries(POSITIONS).map(([k, v]) => <option key={k} value={k}>{t(v)}</option>)}
                       </select>
                     </td>

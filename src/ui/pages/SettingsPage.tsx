@@ -71,7 +71,7 @@ export function SettingsPage() {
           <div className="card stack">
             <h2>{t('restore_title')}</h2>
             <p className="sub">{t('restore_desc')}</p>
-            <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => e.target.files?.[0] && importJson(e.target.files[0])} />
+            <input name="importFile" ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => e.target.files?.[0] && importJson(e.target.files[0])} />
             <div className="row">
               <button className="btn" onClick={() => fileRef.current?.click()}>{t('restore_btn')}</button>
             </div>

@@ -28,7 +28,7 @@ export function HomePage() {
       <div className="stack" style={{ maxWidth: 560 }}>
         <div className="row">
           <h1 className="grow">{t('home_welcome')}</h1>
-          <select className="input input-sm" aria-label={t('language')} value={t.lang} onChange={(e) => setLang(e.target.value as typeof t.lang)}>
+          <select name="language" className="input input-sm" aria-label={t('language')} value={t.lang} onChange={(e) => setLang(e.target.value as typeof t.lang)}>
             {LANGS.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}
           </select>
         </div>
@@ -36,11 +36,11 @@ export function HomePage() {
         <div className="card stack">
           <label className="field">
             <span>{t('home_venue_name')}</span>
-            <input className="input" placeholder={t('home_venue_ph')} value={name} onChange={(e) => setName(e.target.value)} autoFocus />
+            <input name="venueName" className="input" placeholder={t('home_venue_ph')} value={name} onChange={(e) => setName(e.target.value)} autoFocus />
           </label>
           <label className="field">
             <span>{t('home_table_count')}</span>
-            <input className="input input-sm" type="number" min={1} max={50} value={tables} onChange={(e) => setTables(Math.max(1, Number(e.target.value)))} />
+            <input name="tableCount" className="input input-sm" type="number" min={1} max={50} value={tables} onChange={(e) => setTables(Math.max(1, Number(e.target.value)))} />
           </label>
           <button className="btn btn-primary btn-big" disabled={!name.trim()} onClick={() => start(addVenue(name, tables).id)}>
             {t('home_create')}

@@ -104,7 +104,7 @@ export function SessionPage() {
             <button className="btn btn-sm btn-ghost" onClick={() => setPresent(session.id, roster.map((p) => p.id))}>{t('all_in')}</button>
           </div>
           <div className="row" style={{ marginBottom: 12 }}>
-            <input
+            <input name="playerSearch"
               className="input grow"
               placeholder={t('search_or_new')}
               value={query}

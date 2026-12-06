@@ -173,7 +173,7 @@ export function NewTournamentPage() {
               ))}
             </div>
             <div className="row">
-              <input
+              <input name="newPlayer"
                 className="input grow"
                 placeholder={t('new_player_ph')}
                 value={newName}
@@ -274,26 +274,26 @@ export function NewTournamentPage() {
                 <>
                   <div className="row">
                     <span className="grow">{t('groups_count')}</span>
-                    <select className="input input-sm" value={options.groups} onChange={(e) => setOptions({ ...options, groups: Number(e.target.value) })}>
+                    <select name="groups" className="input input-sm" value={options.groups} onChange={(e) => setOptions({ ...options, groups: Number(e.target.value) })}>
                       {[1, 2, 3, 4].map((g) => <option key={g} value={g}>{g}</option>)}
                     </select>
                   </div>
                   <label className="row">
                     <span className="grow">{t('double_round')}</span>
-                    <input type="checkbox" checked={options.doubleRound} onChange={(e) => setOptions({ ...options, doubleRound: e.target.checked })} />
+                    <input name="doubleRound" type="checkbox" checked={options.doubleRound} onChange={(e) => setOptions({ ...options, doubleRound: e.target.checked })} />
                   </label>
                 </>
               )}
               {mode === 'elimination' && (
                 <label className="row">
                   <span className="grow">{t('third_place')}</span>
-                  <input type="checkbox" checked={options.thirdPlace} onChange={(e) => setOptions({ ...options, thirdPlace: e.target.checked })} />
+                  <input name="thirdPlace" type="checkbox" checked={options.thirdPlace} onChange={(e) => setOptions({ ...options, thirdPlace: e.target.checked })} />
                 </label>
               )}
               {mode === 'last_one_standing' && (
                 <div className="row">
                   <span className="grow">{t('lives_count')}</span>
-                  <select className="input input-sm" value={options.lives} onChange={(e) => setOptions({ ...options, lives: Number(e.target.value) })}>
+                  <select name="lives" className="input input-sm" value={options.lives} onChange={(e) => setOptions({ ...options, lives: Number(e.target.value) })}>
                     {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((l) => <option key={l} value={l}>{l}</option>)}
                   </select>
                 </div>
@@ -339,7 +339,7 @@ export function NewTournamentPage() {
           <div className="card stack">
             <div className="card-head">
               <h2>{t('wiz_rules')}</h2>
-              <select className="input input-sm" value={settingsSource} onChange={(e) => applySource(e.target.value)}>
+              <select name="settingsSource" className="input input-sm" value={settingsSource} onChange={(e) => applySource(e.target.value)}>
                 <option value="venue">{t('rules_venue', { venue: venue.name })}</option>
                 {last && <option value="last">{t('rules_last')}</option>}
                 {presets.map((p) => <option key={p.id} value={p.id}>{t('rules_preset', { name: p.name })}</option>)}
@@ -375,7 +375,7 @@ export function NewTournamentPage() {
         <div className="card stack" style={{ maxWidth: 720 }}>
           <label className="field">
             <span>{t('wiz_name')}</span>
-            <input className="input" placeholder={finalName} value={name} onChange={(e) => setName(e.target.value)} />
+            <input name="tournamentName" className="input" placeholder={finalName} value={name} onChange={(e) => setName(e.target.value)} />
           </label>
           <table className="list">
             <tbody>

@@ -15,7 +15,7 @@ export function SettingsForm({ value, onChange, usesPoints = true, allowsDraw = 
   const t = useT();
   const set = <K extends keyof MatchSettings>(k: K, v: MatchSettings[K]) => onChange({ ...value, [k]: v });
   const select = (k: 'goalsToWin' | 'winningSets' | 'pointsWin' | 'pointsDraw', from: number, to: number) => (
-    <select className="input input-sm" value={value[k]} onChange={(e) => set(k, Number(e.target.value))}>
+    <select name={k} className="input input-sm" value={value[k]} onChange={(e) => set(k, Number(e.target.value))}>
       {nums(from, to).map((n) => (
         <option key={n} value={n}>{n}</option>
       ))}
@@ -47,7 +47,7 @@ export function SettingsForm({ value, onChange, usesPoints = true, allowsDraw = 
       {allowsDraw && value.winningSets === 1 && (
         <label className="row">
           <span className="grow">{t('set_allow_draw')}</span>
-          <input type="checkbox" checked={value.allowDraw} onChange={(e) => set('allowDraw', e.target.checked)} />
+          <input name="allowDraw" type="checkbox" checked={value.allowDraw} onChange={(e) => set('allowDraw', e.target.checked)} />
         </label>
       )}
       {usesPoints && (
@@ -64,7 +64,7 @@ export function SettingsForm({ value, onChange, usesPoints = true, allowsDraw = 
           )}
           <label className="row">
             <span className="grow">{t('set_rate_byes')}</span>
-            <input type="checkbox" checked={value.rateByes} onChange={(e) => set('rateByes', e.target.checked)} />
+            <input name="rateByes" type="checkbox" checked={value.rateByes} onChange={(e) => set('rateByes', e.target.checked)} />
           </label>
         </>
       )}

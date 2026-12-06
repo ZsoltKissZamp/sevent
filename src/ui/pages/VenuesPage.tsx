@@ -20,10 +20,10 @@ export function VenuesPage() {
         <h1>{t('nav_venues')}</h1>
       </div>
       <div className="card row" style={{ marginBottom: 16 }}>
-        <input className="input grow" placeholder={t('venue_new_ph')} value={name} onChange={(e) => setName(e.target.value)} />
+        <input name="venueName" className="input grow" placeholder={t('venue_new_ph')} value={name} onChange={(e) => setName(e.target.value)} />
         <label className="row sub">
           {t('tables_label')}
-          <input className="input input-sm" type="number" min={1} max={50} value={tables} onChange={(e) => setTables(Math.max(1, Number(e.target.value)))} />
+          <input name="tableCount" className="input input-sm" type="number" min={1} max={50} value={tables} onChange={(e) => setTables(Math.max(1, Number(e.target.value)))} />
         </label>
         <button
           className="btn btn-primary"
@@ -56,7 +56,7 @@ function VenueCard({ venue, used }: { venue: Venue; used: boolean }) {
   return (
     <div className="card stack">
       <div className="row">
-        <input className="input grow" style={{ fontSize: 18, fontWeight: 600 }} defaultValue={venue.name} onBlur={(e) => e.target.value.trim() && updateVenue(venue.id, { name: e.target.value.trim() })} />
+        <input name="venueName" className="input grow" style={{ fontSize: 18, fontWeight: 600 }} defaultValue={venue.name} onBlur={(e) => e.target.value.trim() && updateVenue(venue.id, { name: e.target.value.trim() })} />
         <button
           className="btn btn-ghost btn-danger"
           disabled={used}
@@ -71,9 +71,9 @@ function VenueCard({ venue, used }: { venue: Venue; used: boolean }) {
         <div className="stack" style={{ gap: 6 }}>
           {venue.tables.map((tb) => (
             <div key={tb.id} className="row">
-              <input className="input grow" defaultValue={tb.name} onBlur={(e) => e.target.value.trim() && setTable(tb.id, { name: e.target.value.trim() })} />
+              <input name="tableName" className="input grow" defaultValue={tb.name} onBlur={(e) => e.target.value.trim() && setTable(tb.id, { name: e.target.value.trim() })} />
               <label className="row sub">
-                <input type="checkbox" checked={tb.active} onChange={(e) => setTable(tb.id, { active: e.target.checked })} /> {t('table_usable')}
+                <input name="tableActive" type="checkbox" checked={tb.active} onChange={(e) => setTable(tb.id, { active: e.target.checked })} /> {t('table_usable')}
               </label>
               <button
                 className="btn btn-sm btn-ghost"

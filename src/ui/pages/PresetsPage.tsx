@@ -26,7 +26,7 @@ export function PresetsPage() {
           {presets.map((p) => (
             <div key={p.id} className="card stack">
               <div className="row">
-                <input className="input grow" defaultValue={p.name} onBlur={(e) => e.target.value.trim() && updatePreset(p.id, { name: e.target.value.trim() })} />
+                <input name="presetName" className="input grow" defaultValue={p.name} onBlur={(e) => e.target.value.trim() && updatePreset(p.id, { name: e.target.value.trim() })} />
                 <button className="btn btn-ghost btn-danger" onClick={() => confirm(t('delete_confirm', { name: p.name })) && deletePreset(p.id)}>
                   {t('delete')}
                 </button>
