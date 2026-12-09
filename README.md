@@ -5,6 +5,11 @@ folyamatait gyúrja egy logikus sorrendbe. Laptopon, tableten és telefonon is h
 Minden adat a böngésző IndexedDB-jében van; mentés JSON-ba a **Beállítások** oldalon.
 (A korábbi „Spinoble” néven mentett adatokat az app első indításkor magától átveszi.)
 
+Online, regisztrációs eseményekhez és versenyekhez (jelentkezés, meghívás, bejelentkezés QR-ral,
+élő nézet, a játékosok eredménybeírása) a **play.macsok.org** való: a versenymotor másolata ott
+a `shared/engine/` alatt él. A két másolat külön fejlődik; motorjavítást mindkettőbe érdemes átvinni.
+A szerveres szinkron kísérlete a `feature/qr_code_support` ágon archívumként maradt meg.
+
 ## Futtatás
 
 ```bash
