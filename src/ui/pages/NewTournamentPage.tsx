@@ -284,7 +284,7 @@ export function NewTournamentPage() {
                   </label>
                 </>
               )}
-              {mode === 'elimination' && (
+              {mode === 'elimination' && unitsFor(n, fm) >= 4 && (
                 <label className="row">
                   <span className="grow">{t('third_place')}</span>
                   <input name="thirdPlace" type="checkbox" checked={options.thirdPlace} onChange={(e) => setOptions({ ...options, thirdPlace: e.target.checked })} />
@@ -298,7 +298,7 @@ export function NewTournamentPage() {
                   </select>
                 </div>
               )}
-              {['swiss', 'rounds', 'monster_dyp'].includes(mode) && <p className="sub">{t('no_options')}</p>}
+              {(['swiss', 'rounds', 'monster_dyp'].includes(mode) || (mode === 'elimination' && unitsFor(n, fm) < 4)) && <p className="sub">{t('no_options')}</p>}
               {mode === 'double_elimination' && (
                 <p className="sub">{t('de_hint')}</p>
               )}
